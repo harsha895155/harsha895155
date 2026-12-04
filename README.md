@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=React+%7C+TypeScript+%7C+Tailwind+CSS;Node.js+%7C+Express+%7C+REST+APIs;Python+%7C+Django+%7C+SQL;MongoDB+%7C+PostgreSQL+%7C+Databases;Flutter+%7C+ESP32+%7C+IoT;AWS+%7C+Google+Cloud+%7C+Vercel;Grade-O+Outstanding+%C3%97+2+internships;Open+to+SWE+internship+opportunities+%F0%9F%8E%AF)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=4100&pause=1000&color=9966F5&center=true&vCenter=true&width=700&lines=React+%7C+TypeScript+%7C+Tailwind+CSS;Node.js+%7C+Express+%7C+REST+APIs;Python+%7C+Django+%7C+SQL;MongoDB+%7C+PostgreSQL+%7C+Databases;Flutter+%7C+ESP32+%7C+IoT;AWS+%7C+Google+Cloud+%7C+Vercel;Grade-O+Outstanding+%C3%97+2+internships;Open+to+SWE+internship+opportunities+%F0%9F%8E%AF)](https://git.io/typing-svg)
 
 <br/>
 
@@ -14,7 +14,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://harsha10003-portfolio.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshavardhan10003@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsha895155)
-[![Profile Views](https://komarev.com/ghpvc/?username=harsha895155&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)](https://github.com/harsha895155)
+[![Third-party badge loads](https://komarev.com/ghpvc/?username=harsha895155&style=for-the-badge&color=7C3AED&label=BADGE+LOADS)](https://github.com/harsha895155)
 
 </div>
 
@@ -103,9 +103,11 @@ Real-time air quality monitoring with ESP32 hardware, a live React web dashboard
 ### 💳 Hollow
 **Production-Grade Financial Intelligence & Expense Tracker**
 
-<a href="https://github.com/harsha895155/Hollow">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=harsha895155&repo=Hollow&theme=midnight-purple&hide_border=true&bg_color=0d0d0d&title_color=7C3AED&text_color=c9d1d9&icon_color=7C3AED" width="100%" alt="Hollow GitHub Repo Stats" />
-</a>
+<!-- HOLLOW-STATS:START -->
+
+**GitHub snapshot:** 1 star · 0 forks · Last push (UTC): **2026-10-04**
+
+<!-- HOLLOW-STATS:END -->
 
 A high-performance, full-stack financial operating system and mobile-ready app featuring real-time liquidity analytics, monthly budget tracking, income management, category customization, receipt attachments, and PDF/CSV reporting.
 
@@ -134,16 +136,16 @@ A high-performance, full-stack financial operating system and mobile-ready app f
 
 <!-- REPOSITORIES:START -->
 
-> 🤖 *Automatically synced with GitHub API daily at 00:00 UTC · Last synced: **Dec 4, 2026***
+> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-04 14:59 UTC***
 
-| Repository | Description | Language | Live Demo | Stars / Forks | Last Active |
+| Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |
 |:---|:---|:---:|:---:|:---:|:---:|
-| [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [🔗 Live Demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
-| [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [🔗 Live Demo](https://airguard-hyperlocal.vercel.app) | ⭐ 0 · 🍴 0 | `2026-12-02` |
-| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [🔗 Live Demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-10-22` |
-| [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [🔗 Live Demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
+| [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
+| [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://airguard-hyperlocal.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
+| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-10-22` |
+| [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
 | [**blog_folut-main**](https://github.com/harsha895155/blog_folut-main) | A full-featured blogging platform built with Django 4.2 and Bootstrap 4. Supports complete CRUD for posts, commenting, like/dislike reactions via AJAX, tagging (django-taggit), draft/publish workflow, category filtering, user profiles with photo uploads, and AWS S3 media storage. Uses a clean service-layer architecture with class-based views. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | ⭐ 0 · 🍴 0 | `2026-07-06` |
-| [**VIDESTORE**](https://github.com/harsha895155/VIDESTORE) | Full-Stack Fashion E-Commerce Platform inspired by Zara/Nike with Razorpay & Cloudinary | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [🔗 Live Demo](https://videstore-ten.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-05-13` |
+| [**VIDESTORE**](https://github.com/harsha895155/VIDESTORE) | Full-Stack Fashion E-Commerce Platform inspired by Zara/Nike with Razorpay & Cloudinary | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://videstore-ten.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-05-13` |
 | [**FineTech**](https://github.com/harsha895155/FineTech) | FinTech Banking Dashboard with hardened JWT authentication & bcrypt security | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | — | ⭐ 1 · 🍴 0 | `2026-03-02` |
 
 <!-- REPOSITORIES:END -->
@@ -197,16 +199,33 @@ A high-performance, full-stack financial operating system and mobile-ready app f
 
 ## 📊 GitHub Stats
 
+<!-- PROFILE-STATS:START -->
+
+### Public project milestones
+
+![Public projects: 7](https://img.shields.io/badge/Public%20projects-7-7C3AED?style=flat-square) ![Stars received: 4](https://img.shields.io/badge/Stars%20received-4-7C3AED?style=flat-square) ![Forks: 0](https://img.shields.io/badge/Forks-0-7C3AED?style=flat-square)
+
+These totals exclude this profile README repository and all private repositories.
+
+### Primary languages by repository
+
+**JavaScript** 5 · **HTML** 1 · **Python** 1
+
+### Recent repository pushes (UTC)
+
+- [Digital-Notes-Management-System](https://github.com/harsha895155/Digital-Notes-Management-System): 2026-12-02
+- [IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System): 2026-12-02
+- [portfolio](https://github.com/harsha895155/portfolio): 2026-10-22
+
+[View the live contribution calendar on GitHub](https://github.com/harsha895155#js-contribution-activity)
+
+<!-- PROFILE-STATS:END -->
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=harsha895155&show_icons=true&theme=midnight-purple&count_private=true&hide_border=true&bg_color=0d0d0d&title_color=7C3AED&text_color=c9d1d9&icon_color=7C3AED" height="175"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsha895155&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d0d0d&title_color=7C3AED&text_color=c9d1d9" height="175"/>
+<img src="https://streak-stats.demolab.com/?user=harsha895155&theme=midnight-purple&hide_border=true&background=0d0d0d&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED" width="55%" alt="Public contribution streak (third-party estimate)"/>
 
-<img src="https://streak-stats.demolab.com/?user=harsha895155&theme=midnight-purple&hide_border=true&background=0d0d0d&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED" width="55%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harsha895155&theme=react-dark&hide_border=true&bg_color=0d0d0d&color=7C3AED&line=7C3AED&point=ffffff" width="95%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=harsha895155&theme=radical&column=4&margin-w=12&margin-h=12&no-frame=true" width="65%"/>
+<sub>Streak visualization is provided by Streak Stats and may be cached. GitHub’s contribution calendar above is the source of record.</sub>
 
 </div>
 
@@ -306,3 +325,4 @@ I'm actively looking for **Software Engineering internship** opportunities. If y
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=130&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
+
