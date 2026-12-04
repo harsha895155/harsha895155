@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Harshavardhan%20Reddy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20real%20products%20that%20ship%20%E2%80%94%20Full%20Stack%20%7C%20Cloud%20%7C%20AI&descAlignY=58&descSize=17&descColor=a0aec0" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12152e,55:271747,100:382360&height=220&section=header&text=Harshavardhan%20Reddy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20real%20products%20that%20ship%20%E2%80%94%20Full%20Stack%20%7C%20Cloud%20%7C%20AI&descAlignY=58&descSize=17&descColor=a0aec0" width="100%"/>
 
 </div>
 
@@ -26,7 +26,7 @@
 
 ## ⚡ Who Am I
 
-![](./assets/motion-divider.svg)
+![Build · Test · Deploy: Full-stack development from database to deployment](./assets/profile-motion/about.svg)
 
 > *"I don't just write code — I ship products that real people use."*
 
@@ -38,6 +38,8 @@ What sets me apart: I've shipped a **live, deployed e-commerce platform** (VideS
 
 ## 🏗️ What I've Built & Shipped
 
+![From idea to live app: E-commerce · Fintech · IoT · Personal finance](./assets/profile-motion/work.svg)
+
 ![Animated project reel: AirGuard, VideStore, Hollow, and GRAMMPAY](./assets/project-reel.svg)
 
 <table>
@@ -45,6 +47,9 @@ What sets me apart: I've shipped a **live, deployed e-commerce platform** (VideS
 <td width="50%" valign="top">
 
 ### 🛒 VideStore
+
+![VideStore: Fashion commerce](./assets/profile-motion/project-videstore.svg)
+
 **Full-Stack Fashion E-Commerce Platform**
 
 The most complete project in my portfolio — a production-deployed store inspired by Zara, Nike and H&M. Real users, real payments, real infrastructure.
@@ -66,6 +71,9 @@ The most complete project in my portfolio — a production-deployed store inspir
 <td width="50%" valign="top">
 
 ### 🏦 GRAMMPAY
+
+![GRAMMPAY: Banking dashboard](./assets/profile-motion/project-grammpay.svg)
+
 **Banking Dashboard Security Rebuild**
 
 Audited a fintech demo application and rebuilt its entire authentication and security layer from scratch after identifying critical vulnerabilities.
@@ -87,6 +95,9 @@ Audited a fintech demo application and rebuilt its entire authentication and sec
 <td width="50%" valign="top">
 
 ### 🌍 AirGuard
+
+![AirGuard: IoT air-quality monitoring](./assets/profile-motion/project-airguard.svg)
+
 **IoT Air Quality Monitoring System** *(Final Year Project)*
 
 Real-time air quality monitoring with ESP32 hardware, a live React web dashboard, and a Flutter mobile companion app — all connected through a Node.js API.
@@ -107,6 +118,9 @@ Real-time air quality monitoring with ESP32 hardware, a live React web dashboard
 <td width="50%" valign="top">
 
 ### 💳 Hollow
+
+![Hollow: Budgeting and expenses](./assets/profile-motion/project-hollow.svg)
+
 **Production-Grade Financial Intelligence & Expense Tracker**
 
 <!-- HOLLOW-STATS:START -->
@@ -140,7 +154,7 @@ A high-performance, full-stack financial operating system and mobile-ready app f
 
 ## 📂 All Public Repositories (Auto-Updated Daily)
 
-![](./assets/motion-divider.svg)
+![Browse the source: Project links, demos, and GitHub activity](./assets/profile-motion/repositories.svg)
 
 <!-- REPOSITORIES:START -->
 
@@ -161,6 +175,8 @@ A high-performance, full-stack financial operating system and mobile-ready app f
 ---
 
 ## 🛠️ Tech Stack
+
+![The stack behind the work: Frontend · Backend · Data · Mobile · Cloud](./assets/profile-motion/skills.svg)
 
 ![Animated skill tracks for frontend, backend, databases, and mobile and IoT](./assets/skills-motion-refresh.svg)
 
@@ -207,7 +223,7 @@ A high-performance, full-stack financial operating system and mobile-ready app f
 
 ## 📊 GitHub Stats
 
-![](./assets/motion-divider.svg)
+![See the activity: API-sourced snapshots and GitHub’s contribution calendar](./assets/profile-motion/stats.svg)
 
 <!-- PROFILE-STATS:START -->
 
@@ -243,7 +259,7 @@ These totals exclude this profile README repository and all private repositories
 
 ## 💼 Internship Experience
 
-![](./assets/motion-divider.svg)
+![Learn by building: Python full-stack development · AWS Generative AI](./assets/profile-motion/experience.svg)
 
 <table>
 <tr>
@@ -278,7 +294,7 @@ These totals exclude this profile README repository and all private repositories
 
 ## 📜 Certifications
 
-![](./assets/motion-divider.svg)
+![Learning across the stack: Cloud · AI · Programming · Databases](./assets/profile-motion/certifications.svg)
 
 | Domain | Certification | Issuer | Verify |
 |--------|--------------|--------|--------|
@@ -301,7 +317,7 @@ These totals exclude this profile README repository and all private repositories
 
 ## 🏅 Achievements
 
-![](./assets/motion-divider.svg)
+![Work beyond the classroom: Hackathons · Technical events · Student recognition](./assets/profile-motion/achievements.svg)
 
 - 🥇 **100% score** in secondary education — Fathima Convent High School
 - 🏆 **Grade-O Outstanding × 2** — consecutive top-10% evaluations across two formal internships
@@ -313,6 +329,8 @@ These totals exclude this profile README repository and all private repositories
 ---
 
 ## 🤝 Let's Connect
+
+![Let’s build something: Portfolio · LinkedIn · Email](./assets/profile-motion/contact.svg)
 
 [![Open to software engineering internships: visit my portfolio](./assets/connect-motion.svg)](https://harsha10003-portfolio.vercel.app/)
 
@@ -340,7 +358,7 @@ I'm actively looking for **Software Engineering internship** opportunities. If y
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=130&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12152e,55:271747,100:382360&height=130&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
 

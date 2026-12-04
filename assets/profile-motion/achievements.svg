@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="134" viewBox="0 0 760 134" role="img" aria-labelledby="art-title">
+<title id="art-title">Work beyond the classroom — Hackathons · Technical events · Student recognition</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#12152e"/><stop offset=".68" stop-color="#22153f"/><stop offset="1" stop-color="#2d1953"/></linearGradient>
+ <linearGradient id="rail"><stop stop-color="#7459c9"/><stop offset=".58" stop-color="#a385ec"/><stop offset="1" stop-color="#f0b5ff"/></linearGradient>
+ <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#f0b5ff" stroke-opacity=".12" fill="none"/></pattern>
+ <radialGradient id="haze"><stop stop-color="#f0b5ff" stop-opacity=".25"/><stop offset="1" stop-color="#f0b5ff" stop-opacity="0"/></radialGradient>
+ <clipPath id="mask"><rect width="760" height="134" rx="15"/></clipPath>
+</defs>
+<style>
+ .light {animation:breathe 4.2s ease-in-out infinite}
+ .track {transform-origin:679px 67px;animation:spin 12s linear infinite}
+ .trace {stroke-dasharray:90 800;animation:sweep 5s ease-in-out infinite}
+ @keyframes breathe {50%{opacity:.43}}
+ @keyframes spin {to{transform:rotate(360deg)}}
+ @keyframes sweep {0%,5%{stroke-dashoffset:88;opacity:0}23%,69%{opacity:.8}95%,100%{stroke-dashoffset:-760;opacity:0}}
+ @media(prefers-reduced-motion:reduce){.light,.track,.trace{animation:none}.trace{opacity:0}}
+</style>
+<g clip-path="url(#mask)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="760" height="134" fill="url(#bg)"/>
+ <path d="M463.59999999999997 0H760V134H334.4z" fill="url(#grid)"/>
+ <ellipse class="light" cx="679" cy="67" rx="145" ry="110" fill="url(#haze)"/>
+ <path d="M0 0h760v4H0z" fill="url(#rail)"/>
+ <text x="32" y="36" fill="#f0b5ff" font-size="15" font-weight="800" letter-spacing="2.1">MILESTONES</text>
+ <text x="29" y="78" fill="#f9f5ff" font-size="37" font-weight="810">Work beyond the classroom</text>
+ <text x="32" y="109" fill="#e8e0f4" font-size="21" font-weight="560">Hackathons · Technical events · Student recognition</text>
+ <circle class="track" cx="679" cy="67" r="49" fill="none" stroke="#f0b5ff" stroke-dasharray="23 10 3 19" stroke-opacity=".62"/>
+ <g transform="translate(679 67) scale(1)"><path d="M0-27v54M-27 0h54M-18-18l36 36m0-36-36 36" fill="none" stroke="#f0b5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <path class="trace" d="M17 126H743" stroke="#f0b5ff" stroke-width="2" stroke-linecap="round" fill="none"/>
+</g>
+<rect x=".5" y=".5" width="759" height="133" rx="15" fill="none" stroke="#9880c8" stroke-opacity=".56"/>
+</svg>
