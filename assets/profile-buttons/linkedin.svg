@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="36" viewBox="0 0 113 36" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<rect x=".5" y=".5" width="112" height="35" rx="8" fill="#18262B" stroke="#64877D"/>
+<path d="M4 7v10m0-15v1m5 14V7m0 5c0-6 8-6 8 0v5" transform="translate(11 8)" fill="none" stroke="#E8FFF5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="37" y="23" font-size="14" font-family="system-ui,-apple-system,Segoe UI,sans-serif" fill="#E8FFF5" font-weight="730">LinkedIn</text>
+</svg>

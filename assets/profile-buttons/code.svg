@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="36" viewBox="0 0 133 36" role="img" aria-label="Source code">
+<title>Source code</title>
+<rect x=".5" y=".5" width="132" height="35" rx="8" fill="#18262B" stroke="#64877D"/>
+<path d="m7 4-4 5 4 5m6-10 4 5-4 5m-2-12-2 14" transform="translate(11 8)" fill="none" stroke="#E8FFF5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="37" y="23" font-size="14" font-family="system-ui,-apple-system,Segoe UI,sans-serif" fill="#E8FFF5" font-weight="730">Source code</text>
+</svg>

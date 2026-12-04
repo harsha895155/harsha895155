@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="36" viewBox="0 0 89 36" role="img" aria-label="Email">
+<title>Email</title>
+<rect x=".5" y=".5" width="88" height="35" rx="8" fill="#18262B" stroke="#64877D"/>
+<path d="M2 4h16v12H2zm0 1 8 6 8-6" transform="translate(11 8)" fill="none" stroke="#E8FFF5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="37" y="23" font-size="14" font-family="system-ui,-apple-system,Segoe UI,sans-serif" fill="#E8FFF5" font-weight="730">Email</text>
+</svg>
