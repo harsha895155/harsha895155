@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="208" viewBox="0 0 760 208" role="img" aria-labelledby="ptitle">
+<title id="ptitle">Animated project reel featuring AirGuard, VideStore, Hollow and GRAMMPAY</title>
+<defs><linearGradient id="deck" x2="1" y2="1"><stop stop-color="#15182f"/><stop offset="1" stop-color="#2b164e"/></linearGradient><clipPath id="edge"><rect width="760" height="208" rx="19"/></clipPath></defs>
+<style>
+.frame,.mark{opacity:0;animation:show 16s linear infinite}.base{opacity:1}
+@keyframes show{0%,22%{opacity:1}25%,98%{opacity:0}100%{opacity:1}}
+.orbit{transform-origin:673px 107px;animation:orbit 11s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.frame,.mark,.orbit{animation:none}}
+</style>
+<g clip-path="url(#edge)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="760" height="208" fill="url(#deck)"/>
+ <path d="M0 0h760v4H0z" fill="#a48af5"/>
+ <g class="orbit" fill="none"><circle cx="673" cy="107" r="64" stroke="#9480d1" opacity=".55" stroke-dasharray="50 12 3 13"/><path d="M673 51l49 84h-98z" stroke="#ae9bea" opacity=".32"/></g>
+ <text x="31" y="41" fill="#d4c4ff" font-size="15" font-weight="800" letter-spacing="2.4">PROJECT REEL</text>
+ <g class="frame base" style="animation-delay:0s">
+  <text x="31" y="94" font-size="47" font-weight="810" fill="#fff">AirGuard</text>
+  <text x="33" y="132" font-size="20" font-weight="550" fill="#eeeeff">ESP32 sensors and a live air-quality dashboard</text>
+  <text x="33" y="163" font-size="19" font-weight="740" fill="#7cddff">ESP32 · React · Express · MongoDB</text>
+  <circle cx="673" cy="107" r="32" fill="#181335" stroke="#7cddff" stroke-opacity=".75"/>
+  <text x="673" y="116" text-anchor="middle" font-size="25" font-weight="800" fill="#7cddff">01</text>
+ </g>
+ <g class="frame" style="animation-delay:-12s">
+  <text x="31" y="94" font-size="47" font-weight="810" fill="#fff">VideStore</text>
+  <text x="33" y="132" font-size="20" font-weight="550" fill="#eeeeff">Fashion storefront, order tracking, and admin dashboard</text>
+  <text x="33" y="163" font-size="19" font-weight="740" fill="#b899ff">React · Express · MongoDB · Cloudinary</text>
+  <circle cx="673" cy="107" r="32" fill="#181335" stroke="#b899ff" stroke-opacity=".75"/>
+  <text x="673" y="116" text-anchor="middle" font-size="25" font-weight="800" fill="#b899ff">02</text>
+ </g>
+ <g class="frame" style="animation-delay:-8s">
+  <text x="31" y="94" font-size="47" font-weight="810" fill="#fff">Hollow</text>
+  <text x="33" y="132" font-size="20" font-weight="550" fill="#eeeeff">Mobile-friendly budgeting and expense tracking</text>
+  <text x="33" y="163" font-size="19" font-weight="740" fill="#82f5ce">React · Recharts · Express · Capacitor</text>
+  <circle cx="673" cy="107" r="32" fill="#181335" stroke="#82f5ce" stroke-opacity=".75"/>
+  <text x="673" y="116" text-anchor="middle" font-size="25" font-weight="800" fill="#82f5ce">03</text>
+ </g>
+ <g class="frame" style="animation-delay:-4s">
+  <text x="31" y="94" font-size="47" font-weight="810" fill="#fff">GRAMMPAY</text>
+  <text x="33" y="132" font-size="20" font-weight="550" fill="#eeeeff">Authentication improvements for a banking demo</text>
+  <text x="33" y="163" font-size="19" font-weight="740" fill="#ffaedc">React · Node.js · bcrypt · JWT</text>
+  <circle cx="673" cy="107" r="32" fill="#181335" stroke="#ffaedc" stroke-opacity=".75"/>
+  <text x="673" y="116" text-anchor="middle" font-size="25" font-weight="800" fill="#ffaedc">04</text>
+ </g>
+<rect x="33" y="183" width="42" height="4" rx="2" fill="#7f70ae" opacity=".55"/><rect class="mark base" style="animation-delay:0s" x="33" y="183" width="42" height="4" rx="2" fill="#7cddff"/>
+<rect x="85" y="183" width="42" height="4" rx="2" fill="#7f70ae" opacity=".55"/><rect class="mark" style="animation-delay:-12s" x="85" y="183" width="42" height="4" rx="2" fill="#b899ff"/>
+<rect x="137" y="183" width="42" height="4" rx="2" fill="#7f70ae" opacity=".55"/><rect class="mark" style="animation-delay:-8s" x="137" y="183" width="42" height="4" rx="2" fill="#82f5ce"/>
+<rect x="189" y="183" width="42" height="4" rx="2" fill="#7f70ae" opacity=".55"/><rect class="mark" style="animation-delay:-4s" x="189" y="183" width="42" height="4" rx="2" fill="#ffaedc"/>
+</g><rect x=".5" y=".5" width="759" height="207" rx="19" fill="none" stroke="#8b75c1" stroke-opacity=".45"/>
+</svg>
