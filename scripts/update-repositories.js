@@ -50,9 +50,23 @@ function formatDate(dateStr) {
   return d.toISOString().split('T')[0];
 }
 
+function normalizeHomepage(homepage) {
+  const value = (homepage || '').trim();
+  if (!value) return null;
+  const candidate = /^[a-z][a-z\d+.-]*:/i.test(value) ? value : `https://${value}`;
+  try {
+    const url = new URL(candidate);
+    return ['https:', 'http:'].includes(url.protocol) && url.hostname.includes('.') && !url.username && !url.password
+      ? url.href.replace(/[()|]/g, char => '%' + char.charCodeAt(0).toString(16))
+      : null;
+  } catch {
+    return null;
+  }
+}
+
 function buildMarkdown(repos) {
   // Filter out the profile repo itself
-  const filtered = repos.filter(r => r.name.toLowerCase() !== USERNAME.toLowerCase());
+  const filtered = repos.filter(r => !r.private && r.name.toLowerCase() !== USERNAME.toLowerCase());
 
   let table = `| Repository | Description | Language | Live Demo | Stars / Forks | Last Active |\n`;
   table += `|:---|:---|:---:|:---:|:---:|:---:|\n`;
@@ -66,11 +80,10 @@ function buildMarkdown(repos) {
       lang = `![${repo.language}](${TECH_BADGES[repo.language]})`;
     }
 
-    const demo = repo.homepage 
-      ? `[🔗 Live Demo](${repo.homepage})` 
-      : '—';
+    const homepage = normalizeHomepage(repo.homepage);
+    const demo = homepage ? `[Live demo](${homepage})` : '—';
 
-    const starsForks = `⭐ ${repo.stargazers_count} &nbsp;|&nbsp; 🍴 ${repo.forks_count}`;
+    const starsForks = `⭐ ${repo.stargazers_count} · 🍴 ${repo.forks_count}`;
     const lastActive = formatDate(repo.pushed_at || repo.updated_at);
 
     // Escape pipe characters in description to prevent table breaking
