@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="113" viewBox="0 0 780 113" role="img" aria-labelledby="art">
+<title id="art">Practice behind the projects — Education, internships and selected credentials</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#121C22"/><stop offset="1" stop-color="#081215"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#CFFE80"/><stop offset=".55" stop-color="#80F0D2"/><stop offset="1" stop-color="#327276"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#63E6B2" stop-opacity=".27"/><stop offset="1" stop-color="#63E6B2" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#A2E4CF" stroke-opacity=".15"/></pattern>
+ <clipPath id="frame"><rect width="780" height="113" rx="18"/></clipPath>
+</defs>
+<style>
+ .sweep{stroke-dasharray:120 900;animation:sweep 6s ease-in-out infinite}
+ .pulse{animation:pulse 3.6s ease-in-out infinite}
+ @keyframes sweep{0%,7%{stroke-dashoffset:125;opacity:0}24%,70%{opacity:.85}93%,100%{stroke-dashoffset:-780;opacity:0}}
+ @keyframes pulse{50%{opacity:.42}}
+ .ring{transform-origin:706px 58px;animation:rotate 11s linear infinite}@keyframes rotate{to{transform:rotate(360deg)}}
+ @media(prefers-reduced-motion:reduce){.sweep,.pulse,.orbit,.slide,.ring,.line{animation:none}}
+</style>
+<g clip-path="url(#frame)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="780" height="113" fill="url(#base)"/>
+ <path d="M0 0h780v3H0z" fill="url(#edge)"/>
+ 
+  <path d="M556 0h224v113H509z" fill="url(#grid)"/>
+  <text x="26" y="31" font-size="14" font-weight="800" letter-spacing="1.7" fill="#80F0D2">02 / EXPERIENCE &amp; LEARNING</text>
+  <text x="25" y="65" font-size="34" font-weight="810" fill="#F1F8F2" letter-spacing="-.6">Practice behind the projects</text>
+  <text x="27" y="94" font-size="20" font-weight="600" fill="#B6CEC5">Education, internships and selected credentials</text>
+  <circle cx="706" cy="58" r="34" fill="#102528" stroke="#80F0D2" stroke-opacity=".52" stroke-dasharray="23 9 4 8" class="ring"/>
+  <g transform="translate(706 58)"><path d="M-23 18V4h13v14zm18 0V-7H8v25zm18 0V-18h13v36z" fill="none" stroke="#80F0D2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path d="M26 106h728" class="sweep" fill="none" stroke="#80F0D2"/>
+
+</g>
+<rect x=".5" y=".5" width="779" height="112" rx="18" fill="none" stroke="#47625A" stroke-opacity=".8"/>
+</svg>

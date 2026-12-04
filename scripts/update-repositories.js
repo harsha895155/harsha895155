@@ -103,7 +103,7 @@ function withMarkers(key, content) {
 
 function badge(label, count) {
   return '![' + label + ': ' + count + '](https://img.shields.io/badge/' +
-    encodeURIComponent(label) + '-' + count + '-7C3AED?style=flat-square)';
+    encodeURIComponent(label) + '-' + count + '-164A43?style=flat-square)';
 }
 
 function buildStats(repos) {

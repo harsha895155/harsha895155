@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="259" viewBox="0 0 780 259" role="img" aria-labelledby="art">
+<title id="art">Animated skills board: frontend, backend, databases, and mobile and IoT</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#121C22"/><stop offset="1" stop-color="#081215"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#CFFE80"/><stop offset=".55" stop-color="#80F0D2"/><stop offset="1" stop-color="#327276"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#63E6B2" stop-opacity=".27"/><stop offset="1" stop-color="#63E6B2" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#A2E4CF" stroke-opacity=".15"/></pattern>
+ <clipPath id="frame"><rect width="780" height="259" rx="18"/></clipPath>
+</defs>
+<style>
+ .sweep{stroke-dasharray:120 900;animation:sweep 6s ease-in-out infinite}
+ .pulse{animation:pulse 3.6s ease-in-out infinite}
+ @keyframes sweep{0%,7%{stroke-dashoffset:125;opacity:0}24%,70%{opacity:.85}93%,100%{stroke-dashoffset:-780;opacity:0}}
+ @keyframes pulse{50%{opacity:.42}}
+ .line{opacity:0;animation:highlight 4.4s linear infinite}@keyframes highlight{0%,20%{opacity:1}30%,100%{opacity:0}}
+ @media(prefers-reduced-motion:reduce){.sweep,.pulse,.orbit,.slide,.ring,.line{animation:none}}
+</style>
+<g clip-path="url(#frame)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="780" height="259" fill="url(#base)"/>
+ <path d="M0 0h780v3H0z" fill="url(#edge)"/>
+ 
+ <rect x="590" width="190" height="259" fill="url(#grid)"/>
+ <g transform="translate(22 19)">
+ <rect width="736" height="49" rx="8" fill="#102125" stroke="#375754"/>
+ <rect class="line" style="animation-delay:-4.4s" width="736" height="49" rx="8" fill="#CFFE80" fill-opacity=".11" stroke="#CFFE80"/>
+ <rect x="11" y="10" width="122" height="29" rx="7" fill="#CFFE80" fill-opacity=".15"/>
+ <text x="24" y="31" font-size="16" fill="#CFFE80" font-weight="810" letter-spacing="1.3">UI</text>
+ <text x="155" y="33" font-size="23" fill="#F0F7F1" font-weight="700">React · TypeScript · Tailwind CSS</text>
+ </g>
+ <g transform="translate(22 77)">
+ <rect width="736" height="49" rx="8" fill="#102125" stroke="#375754"/>
+ <rect class="line" style="animation-delay:-3.3000000000000003s" width="736" height="49" rx="8" fill="#80F0D2" fill-opacity=".11" stroke="#80F0D2"/>
+ <rect x="11" y="10" width="122" height="29" rx="7" fill="#80F0D2" fill-opacity=".15"/>
+ <text x="24" y="31" font-size="16" fill="#80F0D2" font-weight="810" letter-spacing="1.3">API</text>
+ <text x="155" y="33" font-size="23" fill="#F0F7F1" font-weight="700">Node.js · Express · Python · Django</text>
+ </g>
+ <g transform="translate(22 135)">
+ <rect width="736" height="49" rx="8" fill="#102125" stroke="#375754"/>
+ <rect class="line" style="animation-delay:-2.2s" width="736" height="49" rx="8" fill="#82DAFF" fill-opacity=".11" stroke="#82DAFF"/>
+ <rect x="11" y="10" width="122" height="29" rx="7" fill="#82DAFF" fill-opacity=".15"/>
+ <text x="24" y="31" font-size="16" fill="#82DAFF" font-weight="810" letter-spacing="1.3">DATA</text>
+ <text x="155" y="33" font-size="23" fill="#F0F7F1" font-weight="700">MongoDB · PostgreSQL · SQL</text>
+ </g>
+ <g transform="translate(22 193)">
+ <rect width="736" height="49" rx="8" fill="#102125" stroke="#375754"/>
+ <rect class="line" style="animation-delay:-1.1s" width="736" height="49" rx="8" fill="#B6A4FA" fill-opacity=".11" stroke="#B6A4FA"/>
+ <rect x="11" y="10" width="122" height="29" rx="7" fill="#B6A4FA" fill-opacity=".15"/>
+ <text x="24" y="31" font-size="16" fill="#B6A4FA" font-weight="810" letter-spacing="1.3">DEVICES</text>
+ <text x="155" y="33" font-size="23" fill="#F0F7F1" font-weight="700">Flutter · Capacitor · ESP32</text>
+ </g>
+
+</g>
+<rect x=".5" y=".5" width="779" height="258" rx="18" fill="none" stroke="#47625A" stroke-opacity=".8"/>
+</svg>

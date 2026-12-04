@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="265" viewBox="0 0 780 265" role="img" aria-labelledby="art">
+<title id="art">Harshavardhan Reddy — Full-stack development, build log</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#121C22"/><stop offset="1" stop-color="#081215"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#CFFE80"/><stop offset=".55" stop-color="#80F0D2"/><stop offset="1" stop-color="#327276"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#63E6B2" stop-opacity=".27"/><stop offset="1" stop-color="#63E6B2" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#A2E4CF" stroke-opacity=".15"/></pattern>
+ <clipPath id="frame"><rect width="780" height="265" rx="18"/></clipPath>
+</defs>
+<style>
+ .sweep{stroke-dasharray:120 900;animation:sweep 6s ease-in-out infinite}
+ .pulse{animation:pulse 3.6s ease-in-out infinite}
+ @keyframes sweep{0%,7%{stroke-dashoffset:125;opacity:0}24%,70%{opacity:.85}93%,100%{stroke-dashoffset:-780;opacity:0}}
+ @keyframes pulse{50%{opacity:.42}}
+ 
+ .orbit{transform-origin:688px 199px;animation:orbit 14s linear infinite}
+ .slide{opacity:0;animation:alternate 15s linear infinite}.first{opacity:1}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes alternate{0%,28%{opacity:1;transform:translateY(0)}33%{opacity:0;transform:translateY(-5px)}96%{opacity:0;transform:translateY(5px)}100%{opacity:1;transform:translateY(0)}}
+
+ @media(prefers-reduced-motion:reduce){.sweep,.pulse,.orbit,.slide,.ring,.line{animation:none}}
+</style>
+<g clip-path="url(#frame)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="780" height="265" fill="url(#base)"/>
+ <path d="M0 0h780v3H0z" fill="url(#edge)"/>
+ 
+ <path d="M500 0h280v265H430z" fill="url(#grid)"/>
+ <ellipse cx="705" cy="145" rx="260" ry="166" fill="url(#glow)" class="pulse"/>
+ <circle cx="39" cy="44" r="5" fill="#CFFE80" class="pulse"/>
+ <text x="55" y="50" fill="#CFFE80" font-size="16" font-weight="760" letter-spacing="2.6">BUILD LOG / FULL-STACK DEVELOPER</text>
+ <text x="31" y="122" fill="#F2F8F3" font-size="58" font-weight="820" letter-spacing="-1.9">Harshavardhan Reddy</text>
+ <path d="M35 144h155" stroke="url(#edge)" stroke-width="3" stroke-linecap="round"/>
+ <g font-size="27" fill="#CBDFD8" font-weight="650">
+  <text x="34" y="185" class="slide first">Web apps · APIs · Databases</text>
+  <text x="34" y="185" class="slide" style="animation-delay:-10s">React · Node.js · Python</text>
+  <text x="34" y="185" class="slide" style="animation-delay:-5s">Dashboards · IoT · Cloud deployment</text>
+ </g>
+ <text x="34" y="230" fill="#B3C9C1" font-size="17" font-weight="670" letter-spacing=".9">B.TECH CSE ’27  /  NELLORE, INDIA</text>
+ <g class="orbit" fill="none">
+  <circle cx="688" cy="199" r="55" stroke="#80F0D2" stroke-opacity=".38" stroke-dasharray="32 14 5 9"/>
+  <circle cx="663" cy="150" r="4" fill="#CFFE80"/>
+ </g>
+ <path d="M35 255h710" stroke="#80F0D2" stroke-width="2" class="sweep"/>
+
+</g>
+<rect x=".5" y=".5" width="779" height="264" rx="18" fill="none" stroke="#47625A" stroke-opacity=".8"/>
+</svg>

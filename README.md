@@ -1,127 +1,44 @@
-<div align="center">
+# Harshavardhan Reddy
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12152e,55:271747,100:382360&height=220&section=header&text=Harshavardhan%20Reddy&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20real%20products%20that%20ship%20%E2%80%94%20Full%20Stack%20%7C%20Cloud%20%7C%20AI&descAlignY=58&descSize=17&descColor=a0aec0" width="100%"/>
+![Harshavardhan Reddy, full-stack developer. Animated highlights: web apps, APIs, databases and IoT.](./assets/build-log/hero.svg)
 
-</div>
+I build full-stack web apps with **React, Node.js, and Python**. My projects range from connecting ESP32 sensors to a live air-quality dashboard to building storefronts, budgeting tools, and notes apps. I'm a final-year B.Tech CSE student in Nellore, graduating in 2027.
 
-<div align="center">
+**[Portfolio](https://harsha10003-portfolio.vercel.app/) · [Selected projects](#selected-projects) · [LinkedIn](https://www.linkedin.com/in/harshavardhanreddy-280392298/) · [Email](mailto:harshavardhan10003@gmail.com)**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=4100&pause=1000&color=9966F5&center=true&vCenter=true&width=700&lines=React+%7C+TypeScript+%7C+Tailwind+CSS;Node.js+%7C+Express+%7C+REST+APIs;Python+%7C+Django+%7C+SQL;MongoDB+%7C+PostgreSQL+%7C+Databases;Flutter+%7C+ESP32+%7C+IoT;AWS+%7C+Google+Cloud+%7C+Vercel;Grade-O+Outstanding+%C3%97+2+internships;Open+to+SWE+internship+opportunities+%F0%9F%8E%AF)](https://git.io/typing-svg)
+## Technical toolkit
 
-<br/>
+![Animated skills board: React, TypeScript, Tailwind CSS, Node.js, Express, Python, Django, MongoDB, PostgreSQL, SQL, Flutter, Capacitor and ESP32.](./assets/build-log/toolkit.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshavardhanreddy-280392298)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://harsha10003-portfolio.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshavardhan10003@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsha895155)
-[![Third-party badge loads](https://komarev.com/ghpvc/?username=harsha895155&style=for-the-badge&color=7C3AED&label=BADGE+LOADS)](https://github.com/harsha895155)
+- **Frontend:** React, TypeScript, JavaScript, Vite, Tailwind CSS
+- **Backend and data:** Node.js, Express, Python, Django, REST APIs, MongoDB, PostgreSQL, SQL
+- **Mobile and hardware:** Flutter, Capacitor, ESP32
+- **Languages and delivery:** Java, Git, GitHub Actions, Vercel, Render; training in AWS and Google Cloud
 
-</div>
+## Selected projects
 
----
+![Selected builds: sensors, storefronts, finance and productivity.](./assets/build-log/work.svg)
 
-[![Animated skills spotlight: frontend, backend, databases, mobile and IoT, and cloud tooling](./assets/skills-spotlight.svg)](#%EF%B8%8F-tech-stack)
+### 01 · AirGuard
 
-**React · Node.js · Python · TypeScript · SQL** &nbsp; · &nbsp; [Explore my tech stack](#%EF%B8%8F-tech-stack)
+**Air-quality monitoring from sensor to dashboard.** My final-year project uses ESP32 nodes, an Express API, and MongoDB to collect readings. A React dashboard plots trends and flags alerts; a Flutter app connects to the same API.
 
-## ⚡ Who Am I
+`ESP32` `React` `Express` `MongoDB` `Flutter`  
+[Live demo](https://airguard-hyperlocal.vercel.app/) · [Source code](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System)
 
-![Build · Test · Deploy: Full-stack development from database to deployment](./assets/profile-motion/about.svg)
+### 02 · VideStore
 
-> *"I don't just write code — I ship products that real people use."*
+**A storefront with a separate admin workflow.** Shoppers can filter the catalog, use the cart, and track orders. The admin dashboard handles inventory and orders, and Cloudinary stores product images.
 
-I'm **Harsha**, a B.Tech CSE student at Geethanjali Institute of Science and Technology (2023–2027), based in Nellore, AP, India. I build full-stack web applications end-to-end — from database design to deployment — and I have hands-on internship experience in both Python full-stack development and AWS Generative AI.
+`React` `Node.js` `Express` `MongoDB` `Cloudinary`  
+[Live demo](https://videstore-ten.vercel.app/) · [Source code](https://github.com/harsha895155/VIDESTORE)
 
-What sets me apart: I've shipped a **live, deployed e-commerce platform** (VideStore), hardened the security of a **banking application**, and earned **Grade-O Outstanding** evaluations on two structured internships. I'm actively looking for a **Software Engineering internship** where I can contribute from day one.
+### 03 · Hollow
 
----
+**A mobile-friendly expense tracker.** Log income and expenses, set budgets by category, attach receipts, and export reports. Recharts presents spending trends; Capacitor supports the mobile build.
 
-## 🏗️ What I've Built & Shipped
-
-![From idea to live app: E-commerce · Fintech · IoT · Personal finance](./assets/profile-motion/work.svg)
-
-![Animated project reel: AirGuard, VideStore, Hollow, and GRAMMPAY](./assets/project-reel.svg)
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 VideStore
-
-![VideStore: Fashion commerce](./assets/profile-motion/project-videstore.svg)
-
-**Full-Stack Fashion E-Commerce Platform**
-
-The most complete project in my portfolio — a production-deployed store inspired by Zara, Nike and H&M. Real users, real payments, real infrastructure.
-
-**What's inside:**
-- Multi-filter product catalog (category, price, size, color, sort)
-- Cart, wishlist, order tracking
-- Admin dashboard for inventory and orders
-- Razorpay + Stripe payment processing
-- Cloudinary image uploads
-- JWT auth with role-based access (admin/user)
-
-**Stack:** React 18 · Vite · Tailwind CSS · Node.js · Express · MongoDB · Cloudinary
-
-[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-000000?style=for-the-badge&logo=vercel)](https://videstore-ten.vercel.app/)
-[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github)](https://github.com/harsha895155/VIDESTORE)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏦 GRAMMPAY
-
-![GRAMMPAY: Banking dashboard](./assets/profile-motion/project-grammpay.svg)
-
-**Banking Dashboard Security Rebuild**
-
-Audited a fintech demo application and rebuilt its entire authentication and security layer from scratch after identifying critical vulnerabilities.
-
-**What I did:**
-- Replaced plaintext credentials with bcrypt hashing
-- Implemented JWT authentication end-to-end
-- Added PIN lockout mechanism
-- Eliminated an unsafe fund-transfer vulnerability
-- Restructured auth middleware for all protected routes
-
-**Stack:** React · JavaScript · Node.js · bcrypt · JWT
-
-[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github)](https://github.com/harsha895155/FineTech)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌍 AirGuard
-
-![AirGuard: IoT air-quality monitoring](./assets/profile-motion/project-airguard.svg)
-
-**IoT Air Quality Monitoring System** *(Final Year Project)*
-
-Real-time air quality monitoring with ESP32 hardware, a live React web dashboard, and a Flutter mobile companion app — all connected through a Node.js API.
-
-**Architecture:**
-- ESP32 + MQ135 + DHT22 sensor layer
-- Node.js/Express REST API
-- MongoDB time-series data storage
-- React + Vite live dashboard with Recharts
-- Flutter cross-platform mobile app
-
-**Stack:** ESP32 · React · Vite · Node.js · MongoDB · Flutter
-
-[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-000000?style=for-the-badge&logo=vercel)](https://airguard-hyperlocal.vercel.app/)
-[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github)](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System)
-
-</td>
-<td width="50%" valign="top">
-
-### 💳 Hollow
-
-![Hollow: Budgeting and expenses](./assets/profile-motion/project-hollow.svg)
-
-**Production-Grade Financial Intelligence & Expense Tracker**
+`React` `Express` `Recharts` `Capacitor`  
+[Live demo](https://harsha895155.github.io/Hollow/) · [Source code](https://github.com/harsha895155/Hollow)
 
 <!-- HOLLOW-STATS:START -->
 
@@ -129,107 +46,37 @@ Real-time air quality monitoring with ESP32 hardware, a live React web dashboard
 
 <!-- HOLLOW-STATS:END -->
 
-A high-performance, full-stack financial operating system and mobile-ready app featuring real-time liquidity analytics, monthly budget tracking, income management, category customization, receipt attachments, and PDF/CSV reporting.
+### 04 · MindDesk
 
-**What's inside:**
-- Inflow & outflow tracking with payment methods and receipt uploads
-- Monthly category budget limits with visual threshold alerts (80% / 100%)
-- Financial intelligence with Recharts donut/bar charts and PDF/CSV export
-- Multi-currency switcher (INR, USD, EUR, GBP, JPY)
-- Full-stack JWT auth, bcrypt security & offline-first fallback
-- Native mobile readiness (PWA + Capacitor)
+**A digital notes workspace.** A web app for creating and organizing notes.  
+[Live demo](https://mind-desk-system.vercel.app/) · [Source code](https://github.com/harsha895155/Digital-Notes-Management-System)
 
-**Stack:** React 18 · Vite · Tailwind CSS · Node.js · Express · Recharts · Capacitor
+**Also on GitHub:** [FineTech / GRAMMPAY](https://github.com/harsha895155/FineTech), a banking demo with JWT-protected routes and bcrypt credential hashing · [Django blog](https://github.com/harsha895155/blog_folut-main), with publishing, comments, and tagging.
 
-[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-000000?style=for-the-badge&logo=vercel)](https://harsha895155.github.io/Hollow/)
-[![View Code](https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github)](https://github.com/harsha895155/Hollow)
-[![GitHub Stars](https://img.shields.io/github/stars/harsha895155/Hollow?style=for-the-badge&logo=github&color=7C3AED)](https://github.com/harsha895155/Hollow/stargazers)
-[![Last Commit](https://img.shields.io/github/last-commit/harsha895155/Hollow/master?style=for-the-badge&logo=git&color=7C3AED)](https://github.com/harsha895155/Hollow/commits/master)
+## Experience and education
 
-</td>
-</tr>
-</table>
+![Experience and education: internships, coursework, and credentials.](./assets/build-log/experience.svg)
 
----
+- **AWS Generative AI Virtual Internship** · AICTE / EduSkills · Apr–Jun 2026. Covered machine learning, NLP, and generative AI foundations. Grade O (Outstanding).
+- **Python Full Stack Developer Virtual Internship** · EduSkills / APSCHE · Jan–Mar 2026. Built applications using Python, Django, SQL, and web technologies. Grade O (Outstanding).
+- **B.Tech, Computer Science & Engineering** · Geethanjali Institute of Science and Technology · 2023–2027.
 
-## 📂 All Public Repositories (Auto-Updated Daily)
+### Selected credentials and highlights
 
-![Browse the source: Project links, demos, and GitHub activity](./assets/profile-motion/repositories.svg)
+- [AWS Academy Graduate: Machine Learning for NLP](https://www.credly.com/go/kCg7it0n)
+- [Google Cloud: Introduction to Generative AI](https://coursera.org/verify/Q2TKBQ0LW3WE)
+- Java and PostgreSQL training · IIT Bombay Spoken Tutorial
+- 48-hour Vibrant national-level hackathon · Geethanjali Institute and Vaultsphere AI Technologies
 
-<!-- REPOSITORIES:START -->
+## GitHub activity
 
-> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-04 14:59 UTC***
-
-| Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |
-|:---|:---|:---:|:---:|:---:|:---:|
-| [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
-| [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://airguard-hyperlocal.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
-| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-10-22` |
-| [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
-| [**blog_folut-main**](https://github.com/harsha895155/blog_folut-main) | A full-featured blogging platform built with Django 4.2 and Bootstrap 4. Supports complete CRUD for posts, commenting, like/dislike reactions via AJAX, tagging (django-taggit), draft/publish workflow, category filtering, user profiles with photo uploads, and AWS S3 media storage. Uses a clean service-layer architecture with class-based views. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | ⭐ 0 · 🍴 0 | `2026-07-06` |
-| [**VIDESTORE**](https://github.com/harsha895155/VIDESTORE) | Full-Stack Fashion E-Commerce Platform inspired by Zara/Nike with Razorpay & Cloudinary | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://videstore-ten.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-05-13` |
-| [**FineTech**](https://github.com/harsha895155/FineTech) | FinTech Banking Dashboard with hardened JWT authentication & bcrypt security | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | — | ⭐ 1 · 🍴 0 | `2026-03-02` |
-
-<!-- REPOSITORIES:END -->
-
----
-
-## 🛠️ Tech Stack
-
-![The stack behind the work: Frontend · Backend · Data · Mobile · Cloud](./assets/profile-motion/skills.svg)
-
-![Animated skill tracks for frontend, backend, databases, and mobile and IoT](./assets/skills-motion-refresh.svg)
-
-<div align="center">
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Cloud & AI/ML**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-![See the activity: API-sourced snapshots and GitHub’s contribution calendar](./assets/profile-motion/stats.svg)
+![GitHub activity: public repository data and a live contribution calendar.](./assets/build-log/activity.svg)
 
 <!-- PROFILE-STATS:START -->
 
 ### Public project milestones
 
-![Public projects: 7](https://img.shields.io/badge/Public%20projects-7-7C3AED?style=flat-square) ![Stars received: 4](https://img.shields.io/badge/Stars%20received-4-7C3AED?style=flat-square) ![Forks: 0](https://img.shields.io/badge/Forks-0-7C3AED?style=flat-square)
+![Public projects: 7](https://img.shields.io/badge/Public%20projects-7-164A43?style=flat-square) ![Stars received: 4](https://img.shields.io/badge/Stars%20received-4-164A43?style=flat-square) ![Forks: 0](https://img.shields.io/badge/Forks-0-164A43?style=flat-square)
 
 These totals exclude this profile README repository and all private repositories.
 
@@ -247,118 +94,31 @@ These totals exclude this profile README repository and all private repositories
 
 <!-- PROFILE-STATS:END -->
 
-<div align="center">
+<details>
+<summary>All public project repositories and demo links</summary>
 
-<img src="https://streak-stats.demolab.com/?user=harsha895155&theme=midnight-purple&hide_border=true&background=0d0d0d&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED" width="55%" alt="Public contribution streak (third-party estimate)"/>
+<!-- REPOSITORIES:START -->
 
-<sub>Streak visualization is provided by Streak Stats and may be cached. GitHub’s contribution calendar above is the source of record.</sub>
+> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-04 15:14 UTC***
 
-</div>
+| Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |
+|:---|:---|:---:|:---:|:---:|:---:|
+| [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
+| [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://airguard-hyperlocal.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
+| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-10-22` |
+| [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
+| [**blog_folut-main**](https://github.com/harsha895155/blog_folut-main) | A full-featured blogging platform built with Django 4.2 and Bootstrap 4. Supports complete CRUD for posts, commenting, like/dislike reactions via AJAX, tagging (django-taggit), draft/publish workflow, category filtering, user profiles with photo uploads, and AWS S3 media storage. Uses a clean service-layer architecture with class-based views. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | ⭐ 0 · 🍴 0 | `2026-07-06` |
+| [**VIDESTORE**](https://github.com/harsha895155/VIDESTORE) | Full-Stack Fashion E-Commerce Platform inspired by Zara/Nike with Razorpay & Cloudinary | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://videstore-ten.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-05-13` |
+| [**FineTech**](https://github.com/harsha895155/FineTech) | FinTech Banking Dashboard with hardened JWT authentication & bcrypt security | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | — | ⭐ 1 · 🍴 0 | `2026-03-02` |
 
----
+<!-- REPOSITORIES:END -->
 
-## 💼 Internship Experience
+</details>
 
-![Learn by building: Python full-stack development · AWS Generative AI](./assets/profile-motion/experience.svg)
+## Contact
 
-<table>
-<tr>
-<td>
+[![Open to software engineering roles. Explore the portfolio.](./assets/build-log/contact.svg)](https://harsha10003-portfolio.vercel.app/)
 
-### 🤖 AWS Gen AI Virtual Internship
-**AICTE — EduSkills (AWS Academy Curriculum)**
-**Apr 2026 – Jun 2026 · Remote**
+I'm open to **software engineering internships and entry-level roles**.
 
-8-week structured program covering Machine Learning foundations (Amazon SageMaker, XGBoost), Natural Language Processing, and Generative AI fundamentals including prompt engineering and responsible AI practices.
-
-🏆 **Grade-O Outstanding** — top 10% of participants (score band: 90–100/100)
-
-</td>
-</tr>
-<tr>
-<td>
-
-### 🐍 Python Full Stack Developer Virtual Internship
-**EduSkills & Andhra Pradesh State Council of Higher Education (APSCHE)**
-**Jan 2026 – Mar 2026 · Remote · 120 hours**
-
-10-week, 120-hour program covering the complete Python full-stack: HTML5, CSS3, JavaScript, jQuery, Python, Django, SQL, and Git version control. Delivered evaluated projects and passed all module assessments.
-
-🏆 **Grade-O Outstanding** — top 10% of participants (score band: 90–100/100)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📜 Certifications
-
-![Learning across the stack: Cloud · AI · Programming · Databases](./assets/profile-motion/certifications.svg)
-
-| Domain | Certification | Issuer | Verify |
-|--------|--------------|--------|--------|
-| ☁️ Cloud | AWS Academy Graduate — ML for NLP Training Badge | AWS Academy | [Credly](https://www.credly.com/go/kCg7it0n) |
-| ☁️ Cloud | AWS Cloud Computing | APSSDC | — |
-| ☁️ Cloud | Google Cloud Computing Foundations & Generative AI (8 courses) | GDSC | — |
-| 🤖 AI/ML | Introduction to Generative AI | Google Cloud / Coursera | [Verify](https://coursera.org/verify/Q2TKBQ0LW3WE) |
-| 🤖 AI/ML | Introduction to Large Language Models | Google Cloud / Coursera | [Verify](https://coursera.org/verify/QT5BESYQBKGF) |
-| 🤖 AI/ML | Introduction to Responsible AI | Google Cloud / Coursera | [Verify](https://coursera.org/verify/AS6TIAD3EVQN) |
-| 🤖 AI/ML | Basics of Python | Infosys Springboard | [verify.onwingspan.com](https://verify.onwingspan.com) |
-| 🤖 AI/ML | Explore Machine Learning using Python | Infosys Springboard | [verify.onwingspan.com](https://verify.onwingspan.com) |
-| 🤖 AI/ML | Intro to AI · Deep Learning · NLP | Infosys Springboard | [verify.onwingspan.com](https://verify.onwingspan.com) |
-| 💻 Programming | Java Training & Certification | IIT Bombay Spoken Tutorial | Score: 85% |
-| 💻 Programming | RDBMS PostgreSQL Certification | IIT Bombay Spoken Tutorial | Score: 90% |
-| 📚 Academic | Natural Language Processing — **Elite** | NPTEL / IIT Kharagpur | Score: 60% |
-| 📚 Academic | Quantum Computing: Algorithms & Qiskit | NPTEL / IIT Madras | Score: 47% |
-| 🎓 Skills | Conflict Resolution in Leadership & Talent Management | Udemy | [Verify](https://ude.my/UC-6611d901-33c5-4e6c-9184-2cabec503adf) |
-
----
-
-## 🏅 Achievements
-
-![Work beyond the classroom: Hackathons · Technical events · Student recognition](./assets/profile-motion/achievements.svg)
-
-- 🥇 **100% score** in secondary education — Fathima Convent High School
-- 🏆 **Grade-O Outstanding × 2** — consecutive top-10% evaluations across two formal internships
-- ⚡ **48-Hour Hackathon** — Vibrant National-Level, Geethanjali Institute & Vaultsphere AI Technologies
-- 🎓 **Cynosure 2k24** — Technical Quiz & Symposium, Sri Venkateswara University College of Engineering
-- 🏭 **Industrial Visit Certificate** — BICS Global (2025)
-- 🏅 **Outstanding Achievement Award** — AWS Student Builder Group, Geethanjali Institute
-
----
-
-## 🤝 Let's Connect
-
-![Let’s build something: Portfolio · LinkedIn · Email](./assets/profile-motion/contact.svg)
-
-[![Open to software engineering internships: visit my portfolio](./assets/connect-motion.svg)](https://harsha10003-portfolio.vercel.app/)
-
-<div align="center">
-
-I'm actively looking for **Software Engineering internship** opportunities. If you're a recruiter, hiring manager, or fellow developer — let's talk.
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshavardhanreddy-280392298)
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshavardhan10003@gmail.com)
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://harsha10003-portfolio.vercel.app/)
-
-<br/>
-
-📍 Nellore, Andhra Pradesh, India &nbsp;|&nbsp; 📞 +91 8951556645 &nbsp;|&nbsp; Open to Remote & On-site
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="70%"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12152e,55:271747,100:382360&height=130&section=footer&animation=fadeIn" width="100%"/>
-
-</div>
-
+**[Portfolio](https://harsha10003-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshavardhanreddy-280392298/) · [Email](mailto:harshavardhan10003@gmail.com)**
