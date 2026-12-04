@@ -45,9 +45,8 @@ async function fetchRepos() {
 }
 
 function formatDate(dateStr) {
-  if (!dateStr) return '—';
-  const d = new Date(dateStr);
-  return d.toISOString().split('T')[0];
+  const d = new Date(dateStr || NaN);
+  return Number.isFinite(d.valueOf()) ? d.toISOString().split('T')[0] : '—';
 }
 
 function normalizeHomepage(homepage) {
@@ -64,11 +63,14 @@ function normalizeHomepage(homepage) {
   }
 }
 
-function buildMarkdown(repos) {
-  // Filter out the profile repo itself
-  const filtered = repos.filter(r => !r.private && r.name.toLowerCase() !== USERNAME.toLowerCase());
+function publicProjects(repos) {
+  return repos.filter(r => r.private === false && r.owner?.login.toLowerCase() === USERNAME && r.name.toLowerCase() !== USERNAME);
+}
 
-  let table = `| Repository | Description | Language | Live Demo | Stars / Forks | Last Active |\n`;
+function buildMarkdown(repos, syncedAt) {
+  const filtered = publicProjects(repos);
+
+  let table = `| Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |\n`;
   table += `|:---|:---|:---:|:---:|:---:|:---:|\n`;
 
   for (const repo of filtered) {
@@ -84,7 +86,7 @@ function buildMarkdown(repos) {
     const demo = homepage ? `[Live demo](${homepage})` : '—';
 
     const starsForks = `⭐ ${repo.stargazers_count} · 🍴 ${repo.forks_count}`;
-    const lastActive = formatDate(repo.pushed_at || repo.updated_at);
+    const lastActive = formatDate(repo.pushed_at);
 
     // Escape pipe characters in description to prevent table breaking
     const cleanDesc = desc.replace(/\|/g, '-');
@@ -92,14 +94,47 @@ function buildMarkdown(repos) {
     table += `| ${name} | ${cleanDesc} | ${lang} | ${demo} | ${starsForks} | \`${lastActive}\` |\n`;
   }
 
-  const today = new Date().toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric',
-    timeZone: 'UTC'
-  });
+  return `<!-- REPOSITORIES:START -->\n\n> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **${syncedAt}***\n\n${table}\n<!-- REPOSITORIES:END -->`;
+}
 
-  return `<!-- REPOSITORIES:START -->\n\n> 🤖 *Automatically synced with GitHub API daily at 00:00 UTC · Last synced: **${today}***\n\n${table}\n<!-- REPOSITORIES:END -->`;
+function withMarkers(key, content) {
+  return '<!-- ' + key + ':START -->\n\n' + content + '\n\n<!-- ' + key + ':END -->';
+}
+
+function badge(label, count) {
+  return '![' + label + ': ' + count + '](https://img.shields.io/badge/' +
+    encodeURIComponent(label) + '-' + count + '-7C3AED?style=flat-square)';
+}
+
+function buildStats(repos) {
+  const projects = publicProjects(repos);
+  const sum = field => projects.reduce((n, repo) => n + repo[field], 0);
+  const languages = new Map();
+  for (const repo of projects) {
+    if (repo.language) languages.set(repo.language, (languages.get(repo.language) || 0) + 1);
+  }
+  const breakdown = [...languages].sort((a,b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([name, n]) => '**' + name + '** ' + n).join(' · ') || 'No primary language reported';
+  const recent = [...projects].filter(r => formatDate(r.pushed_at) !== '—')
+    .sort((a,b) => Date.parse(b.pushed_at) - Date.parse(a.pushed_at)).slice(0, 3)
+    .map(r => '- [' + r.name + '](' + r.html_url + '): ' + formatDate(r.pushed_at)).join('\n');
+  return withMarkers('PROFILE-STATS',
+    '### Public project milestones\n\n' +
+    badge('Public projects', projects.length) + ' ' +
+    badge('Stars received', sum('stargazers_count')) + ' ' +
+    badge('Forks', sum('forks_count')) + '\n\n' +
+    'These totals exclude this profile README repository and all private repositories.\n\n' +
+    '### Primary languages by repository\n\n' + breakdown + '\n\n' +
+    '### Recent repository pushes (UTC)\n\n' + (recent || 'No dated pushes available.') + '\n\n' +
+    '[View the live contribution calendar on GitHub](https://github.com/' + USERNAME + '#js-contribution-activity)');
+}
+
+function buildHollowStats(repos) {
+  const hollow = publicProjects(repos).find(r => r.name.toLowerCase() === 'hollow');
+  return withMarkers('HOLLOW-STATS', hollow
+    ? '**GitHub snapshot:** ' + hollow.stargazers_count + (hollow.stargazers_count === 1 ? ' star · ' : ' stars · ') +
+      hollow.forks_count + (hollow.forks_count === 1 ? ' fork' : ' forks') + ' · Last push (UTC): **' + formatDate(hollow.pushed_at) + '**'
+    : '**GitHub snapshot:** Public repository data unavailable.');
 }
 
 async function main() {
@@ -107,7 +142,10 @@ async function main() {
   const repos = await fetchRepos();
   console.log(`Fetched ${repos.length} repositories.`);
 
-  const generatedMarkdown = buildMarkdown(repos);
+  if (!Array.isArray(repos) || !publicProjects(repos).length) throw new Error('Missing public project data');
+  const now = new Date();
+  const syncedAt = now.toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
+  const generatedMarkdown = buildMarkdown(repos, syncedAt);
 
   if (!fs.existsSync(README_PATH)) {
     console.error(`README not found at ${README_PATH}`);
@@ -128,6 +166,10 @@ async function main() {
     readme += `\n\n---\n\n## 📂 All Public Repositories (Auto-Updated Daily)\n\n${generatedMarkdown}\n`;
   }
 
+  for (const [key, block] of [['PROFILE-STATS', buildStats(repos)], ['HOLLOW-STATS', buildHollowStats(repos)]]) {
+    const marker = new RegExp('<!-- ' + key + ':START -->[\\s\\S]*?<!-- ' + key + ':END -->');
+    if (marker.test(readme)) readme = readme.replace(marker, () => block);
+  }
   fs.writeFileSync(README_PATH, readme, 'utf8');
   console.log('Successfully updated README.md with latest repository information!');
 }
