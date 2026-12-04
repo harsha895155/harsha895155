@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="292" viewBox="0 0 700 292" role="img" aria-labelledby="title">
+<title id="title">Animated technical skill tracks: frontend, backend, databases, mobile and IoT</title>
+<style>
+ .trace { stroke-dasharray: 36 576; animation: trace 6s linear infinite; }
+ @keyframes trace { to { stroke-dashoffset: -612; } }
+ @media(prefers-reduced-motion:reduce) { .trace {animation:none;opacity:0;} }
+</style>
+<g transform="translate(0 0)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect x="1" y="1" width="698" height="67" rx="13" fill="#121b31" stroke="#6c70a1" stroke-opacity=".65"/>
+ <rect x="16" y="13" width="45" height="37" rx="8" fill="#61e9e0" fill-opacity=".15"/>
+ <text x="38.5" y="38" text-anchor="middle" font-size="18" font-weight="750" fill="#61e9e0">01</text>
+ <text x="77" y="28" font-size="17" font-weight="780" fill="#61e9e0">FRONTEND</text>
+ <text x="77" y="52" font-size="23" font-weight="640" fill="#f1f4ff">React · TypeScript · JavaScript</text>
+ <path d="M78 65h570" stroke="#61e9e0" stroke-opacity=".2"/>
+ <path class="trace" style="animation-delay:0s" d="M78 65h570" stroke="#61e9e0" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+ </g>
+<g transform="translate(0 74)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect x="1" y="1" width="698" height="67" rx="13" fill="#121b31" stroke="#6c70a1" stroke-opacity=".65"/>
+ <rect x="16" y="13" width="45" height="37" rx="8" fill="#ad9aff" fill-opacity=".15"/>
+ <text x="38.5" y="38" text-anchor="middle" font-size="18" font-weight="750" fill="#ad9aff">02</text>
+ <text x="77" y="28" font-size="17" font-weight="780" fill="#ad9aff">BACKEND</text>
+ <text x="77" y="52" font-size="23" font-weight="640" fill="#f1f4ff">Node.js · Express · Python · Django</text>
+ <path d="M78 65h570" stroke="#ad9aff" stroke-opacity=".2"/>
+ <path class="trace" style="animation-delay:-1.3s" d="M78 65h570" stroke="#ad9aff" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+ </g>
+<g transform="translate(0 148)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect x="1" y="1" width="698" height="67" rx="13" fill="#121b31" stroke="#6c70a1" stroke-opacity=".65"/>
+ <rect x="16" y="13" width="45" height="37" rx="8" fill="#75dcff" fill-opacity=".15"/>
+ <text x="38.5" y="38" text-anchor="middle" font-size="18" font-weight="750" fill="#75dcff">03</text>
+ <text x="77" y="28" font-size="17" font-weight="780" fill="#75dcff">DATA</text>
+ <text x="77" y="52" font-size="23" font-weight="640" fill="#f1f4ff">MongoDB · PostgreSQL · SQL</text>
+ <path d="M78 65h570" stroke="#75dcff" stroke-opacity=".2"/>
+ <path class="trace" style="animation-delay:-2.6s" d="M78 65h570" stroke="#75dcff" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+ </g>
+<g transform="translate(0 222)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect x="1" y="1" width="698" height="67" rx="13" fill="#121b31" stroke="#6c70a1" stroke-opacity=".65"/>
+ <rect x="16" y="13" width="45" height="37" rx="8" fill="#f6aae9" fill-opacity=".15"/>
+ <text x="38.5" y="38" text-anchor="middle" font-size="18" font-weight="750" fill="#f6aae9">04</text>
+ <text x="77" y="28" font-size="17" font-weight="780" fill="#f6aae9">MOBILE + IOT</text>
+ <text x="77" y="52" font-size="23" font-weight="640" fill="#f1f4ff">Flutter · Capacitor · ESP32</text>
+ <path d="M78 65h570" stroke="#f6aae9" stroke-opacity=".2"/>
+ <path class="trace" style="animation-delay:-3.9000000000000004s" d="M78 65h570" stroke="#f6aae9" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+ </g>
+</svg>
