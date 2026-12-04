@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="235" viewBox="0 0 760 235" role="img" aria-labelledby="title d">
+<title id="title">MindDesk</title><desc id="d">A focused workspace to create and organize notes. WEB APP, DIGITAL NOTES</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#122022"/><stop offset="1" stop-color="#10131F"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" stroke="#FDBDDF" stroke-opacity=".12" fill="none"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#FDBDDF" stop-opacity=".24"/><stop offset="1" stop-color="#FDBDDF" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect width="760" height="235" rx="16"/></clipPath>
+
+ <radialGradient id="ambient-aurora-a"><stop stop-color="#B782D7" stop-opacity=".38"/><stop offset=".5" stop-color="#B782D7" stop-opacity=".13"/><stop offset="1" stop-color="#B782D7" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ambient-aurora-b"><stop stop-color="#578FE4" stop-opacity=".43"/><stop offset=".55" stop-color="#578FE4" stop-opacity=".17"/><stop offset="1" stop-color="#578FE4" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ambient-ribbon" x1="0" y1=".4" x2="1" y2=".6"><stop stop-color="#B782D7" stop-opacity="0"/><stop offset=".42" stop-color="#B782D7" stop-opacity=".19"/><stop offset=".72" stop-color="#EBA6DD" stop-opacity=".30"/><stop offset="1" stop-color="#578FE4" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+ .title{animation:titleInk 6s ease-in-out infinite}
+ .copy1{animation:lineInk 6s ease-in-out infinite}
+ .copy2{animation:lineInk 6s -3s ease-in-out infinite}
+ .tag{animation:tagGlow 4.8s ease-in-out infinite}
+ .orbit{transform-origin:0 0;animation:orbit 16s linear infinite}
+ .inkbar{stroke-dasharray:75 500;animation:guide 5.2s ease-in-out infinite}
+ @keyframes titleInk{0%,100%{fill:#F4FFF9}50%{fill:#FDBDDF}}
+ @keyframes lineInk{0%,100%{fill:#C6DCD3}50%{fill:#F6FFF9}}
+ @keyframes tagGlow{0%,100%{opacity:.73}50%{opacity:1}}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes guide{0%,8%{stroke-dashoffset:76;opacity:0}32%,70%{opacity:.95}94%,100%{stroke-dashoffset:-385;opacity:0}}
+ @media(prefers-reduced-motion:reduce){.title,.copy1,.copy2,.tag,.orbit,.inkbar{animation:none}.inkbar{opacity:0}}
+
+ .profile-glow-front{animation:profileGlowFront 16s -8s ease-in-out infinite alternate}
+ .profile-glow-back{animation:profileGlowBack 19s -9s ease-in-out infinite alternate}
+ .profile-ribbon{animation:profileRibbon 12s -4.2s ease-in-out infinite alternate}
+ .profile-dust{animation:profileDust 14s -7s ease-in-out infinite alternate}
+ @keyframes profileGlowFront{from{transform:translate(-122px,13px);opacity:.66}to{transform:translate(112px,-20px);opacity:1}}
+ @keyframes profileGlowBack{from{transform:translate(112px,-12px);opacity:.57}to{transform:translate(-129px,15px);opacity:.96}}
+ @keyframes profileRibbon{from{transform:translate(-60px,12px);opacity:.36}to{transform:translate(64px,-12px);opacity:.94}}
+ @keyframes profileDust{from{transform:translate(12px,12px);opacity:.28}to{transform:translate(-19px,-13px);opacity:.75}}
+ @media(prefers-reduced-motion:reduce){.profile-glow-front,.profile-glow-back,.profile-ribbon,.profile-dust{animation:none}.profile-ribbon{opacity:.42}}
+ 
+</style>
+<g clip-path="url(#clip)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="760" height="235" fill="url(#bg)"/>
+ <g role="presentation" aria-hidden="true">
+  <ellipse class="profile-glow-front" cx="593" cy="150" rx="319" ry="216" fill="url(#ambient-aurora-a)"/>
+  <ellipse class="profile-glow-back" cx="380" cy="24" rx="334" ry="204" fill="url(#ambient-aurora-b)"/>
+  <g class="profile-ribbon" fill="none" stroke="url(#ambient-ribbon)" stroke-linecap="round">
+   <path d="M-32 211.5Q220.39999999999998 51.7 387.6 117.5T835 68.14999999999999" stroke-width="39.95"/>
+   <path d="M-34 225.6Q228 65.80000000000001 402.8 129.25T836 86.95" stroke-width="1.45"/>
+  </g>
+  <g class="profile-dust" fill="#EBA6DD"><circle cx="479" cy="204" r="1.7" opacity=".53"/><circle cx="654" cy="63" r="1.05" opacity=".32"/><circle cx="509" cy="108" r="1.05" opacity=".32"/><circle cx="684" cy="153" r="1.05" opacity=".53"/><circle cx="540" cy="197" r="1.7" opacity=".32"/><circle cx="714" cy="56" r="1.05" opacity=".32"/><circle cx="570" cy="101" r="1.05" opacity=".53"/><circle cx="426" cy="146" r="1.05" opacity=".32"/><circle cx="600" cy="190" r="1.7" opacity=".32"/><circle cx="456" cy="49" r="1.05" opacity=".53"/><circle cx="631" cy="94" r="1.05" opacity=".32"/><circle cx="486" cy="139" r="1.05" opacity=".32"/></g>
+ </g>
+ <rect x="523" width="237" height="235" fill="url(#grid)"/>
+ <ellipse cx="657" cy="105" rx="196" ry="121" fill="url(#glow)"/>
+ <path d="M0 0h760v4H0z" fill="#FDBDDF" fill-opacity=".8"/>
+ <text x="32" y="37" font-size="16" font-weight="820" letter-spacing="1.6" fill="#FDBDDF">PRODUCTIVITY</text>
+ <text class="title" x="29" y="92" font-size="56" font-weight="840" letter-spacing="-1.5" fill="#F4FFF9">MindDesk</text>
+ <path d="M32 106h451" stroke="#FDBDDF" stroke-opacity=".24"/>
+ <path class="inkbar" d="M32 106h451" stroke="#FDBDDF" stroke-width="2.4" stroke-linecap="round"/>
+ <text class="copy1" x="32" y="139" font-size="27" font-weight="660" fill="#C6DCD3">A focused workspace to</text>
+ <text class="copy2" x="32" y="169" font-size="27" font-weight="660" fill="#C6DCD3">create and organize notes.</text>
+ <g class="tag" style="animation-delay:0s" transform="translate(32 188)"><rect width="92.5" height="29" rx="7" fill="#FDBDDF" fill-opacity=".10" stroke="#FDBDDF" stroke-opacity=".44"/><text x="13" y="20" font-size="15" font-weight="760" fill="#FDBDDF">WEB APP</text></g>
+<g class="tag" style="animation-delay:0.48s" transform="translate(135.5 188)"><rect width="149.5" height="29" rx="7" fill="#FDBDDF" fill-opacity=".10" stroke="#FDBDDF" stroke-opacity=".44"/><text x="13" y="20" font-size="15" font-weight="760" fill="#FDBDDF">DIGITAL NOTES</text></g>
+ <g transform="translate(645 110)" color="#FDBDDF"><path d="M-45-60h62l28 28v89h-90zm62 0v29h28M-24-6h48m-48 18h48m-48 18h33" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="0" cy="0" r="77" fill="none" stroke="currentColor" stroke-opacity=".29" stroke-dasharray="17 9" class="orbit"/></g>
+</g>
+<rect x=".5" y=".5" width="759" height="234" rx="16" fill="none" stroke="#FDBDDF" stroke-opacity=".30"/>
+</svg>
