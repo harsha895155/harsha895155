@@ -1,6 +1,6 @@
 # Harshavardhan Reddy
 
-![Harshavardhan Reddy, full-stack developer. Animated highlights: web apps, APIs, databases and IoT.](./assets/build-log/hero.svg)
+![Harshavardhan Reddy, full-stack developer. Animated highlights: web apps, APIs, databases and IoT.](./assets/build-log/intro.svg)
 
 I build full-stack web apps with **React, Node.js, and Python**. My projects range from connecting ESP32 sensors to a live air-quality dashboard to building storefronts, budgeting tools, and notes apps. I'm a final-year B.Tech CSE student in Nellore, graduating in 2027.
 
