@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="14" viewBox="0 0 760 14" aria-hidden="true">
+<defs><linearGradient id="r"><stop stop-color="#a48aff" stop-opacity="0"/><stop offset=".32" stop-color="#9f81ff" stop-opacity=".48"/><stop offset=".7" stop-color="#74dcff" stop-opacity=".48"/><stop offset="1" stop-color="#74dcff" stop-opacity="0"/></linearGradient></defs>
+<style>.sweep{stroke-dasharray:115 740;animation:sweep 5s ease-in-out infinite}@keyframes sweep{0%,5%{stroke-dashoffset:115;opacity:0}25%,65%{opacity:.9}90%,100%{stroke-dashoffset:-686;opacity:0}}@media(prefers-reduced-motion:reduce){.sweep{animation:none;opacity:0}}</style>
+<path d="M22 7H738" stroke="url(#r)" stroke-width="1.5"/>
+<path class="sweep" d="M22 7H738" stroke="#a17dff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
