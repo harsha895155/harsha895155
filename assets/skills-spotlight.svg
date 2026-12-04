@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="title desc">
+<title id="title">Harsha's animated skills spotlight</title><desc id="desc">A rotating spotlight for frontend, backend, databases, mobile and IoT, and cloud tooling.</desc>
+<defs>
+ <linearGradient id="night" x2="1" y2="1"><stop stop-color="#11152f"/><stop offset=".6" stop-color="#211246"/><stop offset="1" stop-color="#15132b"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#70e7ff"/><stop offset=".5" stop-color="#b793ff"/><stop offset="1" stop-color="#ffb3ed"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#8d55fa" stop-opacity=".48"/><stop offset="1" stop-color="#8d55fa" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#b8a5f9" stroke-opacity=".13" fill="none"/></pattern>
+ <clipPath id="panel"><rect width="760" height="270" rx="23"/></clipPath>
+</defs>
+<style>
+ .scene,.active {opacity:0;animation:slot 20s linear infinite}
+ .initial {opacity:1}
+ .scene {animation-name:enter}
+ .halo {animation:travel 8s ease-in-out infinite alternate;}
+ .progress {transform-origin:34px 192px;animation:advance 4s linear infinite}
+ .diamond {transform-origin:668px 112px;animation:orbit 16s linear infinite}
+ @keyframes slot {0%,17.5%{opacity:1}20%,98%{opacity:0}100%{opacity:1}}
+ @keyframes enter {0%,17.5%{opacity:1;transform:translateY(0)}20%{opacity:0;transform:translateY(-9px)}98%{opacity:0;transform:translateY(9px)}100%{opacity:1;transform:translateY(0)}}
+ @keyframes travel {to{transform:translateX(-390px) translateY(34px);opacity:.55}}
+ @keyframes advance {0%{transform:scaleX(.005)}100%{transform:scaleX(1)}}
+ @keyframes orbit {to{transform:rotate(360deg)}}
+ @media(prefers-reduced-motion:reduce){.scene,.active,.halo,.progress,.diamond{animation:none}.progress{transform:scaleX(.2)}}
+</style>
+<g clip-path="url(#panel)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="760" height="270" fill="url(#night)"/>
+ <ellipse cx="728" cy="128" rx="280" ry="170" class="halo" fill="url(#halo)"/>
+ <rect width="760" height="270" fill="url(#grid)"/>
+ <path d="M0 0h760v4H0z" fill="url(#line)"/>
+ <rect x="34" y="25" width="222" height="32" rx="16" fill="#c19aff" fill-opacity=".16" stroke="#c19aff" stroke-opacity=".35"/>
+ <circle cx="51" cy="41" r="4.5" fill="#83e7ff"/>
+ <text x="65" y="47" fill="#ede7ff" font-size="16" font-weight="800" letter-spacing="1.6">TECHNICAL SKILLS</text>
+ <path class="diamond" d="M668 61l45 51-45 51-45-51z" stroke="#b7a3ff" stroke-opacity=".46" stroke-dasharray="8 6" fill="none"/>
+ <circle cx="668" cy="112" r="36" stroke="#c7b8ff" stroke-opacity=".31" fill="#161235"/>
+ <g class="scene initial" style="animation-delay:0s">
+  <text x="34" y="112" fill="#fff" font-size="52" font-weight="800" letter-spacing="-1.2">Frontend</text>
+  <text x="36" y="151" fill="#83e7ff" font-size="27" font-weight="720">React · TypeScript · Tailwind CSS</text>
+  <text x="37" y="180" fill="#e2dbf8" font-size="18" font-weight="540">UI components + responsive layouts</text>
+  <text x="668" y="119" fill="#83e7ff" font-size="18" text-anchor="middle" font-weight="800">UI</text>
+ </g>
+ <g class="scene" style="animation-delay:-16s">
+  <text x="34" y="112" fill="#fff" font-size="52" font-weight="800" letter-spacing="-1.2">Backend</text>
+  <text x="36" y="151" fill="#c2a8ff" font-size="27" font-weight="720">Node.js · Express · Python · Django</text>
+  <text x="37" y="180" fill="#e2dbf8" font-size="18" font-weight="540">REST APIs + server-side logic</text>
+  <text x="668" y="119" fill="#c2a8ff" font-size="18" text-anchor="middle" font-weight="800">API</text>
+ </g>
+ <g class="scene" style="animation-delay:-12s">
+  <text x="34" y="112" fill="#fff" font-size="52" font-weight="800" letter-spacing="-1.2">Databases</text>
+  <text x="36" y="151" fill="#7cf5ce" font-size="27" font-weight="720">MongoDB · PostgreSQL · SQL</text>
+  <text x="37" y="180" fill="#e2dbf8" font-size="18" font-weight="540">Data modeling + queries</text>
+  <text x="668" y="119" fill="#7cf5ce" font-size="18" text-anchor="middle" font-weight="800">DB</text>
+ </g>
+ <g class="scene" style="animation-delay:-8s">
+  <text x="34" y="112" fill="#fff" font-size="52" font-weight="800" letter-spacing="-1.2">Mobile &amp; IoT</text>
+  <text x="36" y="151" fill="#ffc0f2" font-size="27" font-weight="720">Flutter · Capacitor · ESP32</text>
+  <text x="37" y="180" fill="#e2dbf8" font-size="18" font-weight="540">Mobile apps + connected sensors</text>
+  <text x="668" y="119" fill="#ffc0f2" font-size="18" text-anchor="middle" font-weight="800">IoT</text>
+ </g>
+ <g class="scene" style="animation-delay:-4s">
+  <text x="34" y="112" fill="#fff" font-size="52" font-weight="800" letter-spacing="-1.2">Cloud &amp; tools</text>
+  <text x="36" y="151" fill="#ffdb9c" font-size="27" font-weight="720">AWS · Google Cloud · Vercel · Git</text>
+  <text x="37" y="180" fill="#e2dbf8" font-size="18" font-weight="540">Deployment + version control</text>
+  <text x="668" y="119" fill="#ffdb9c" font-size="18" text-anchor="middle" font-weight="800">OPS</text>
+ </g>
+ <rect x="34" y="193" width="692" height="3" rx="1.5" fill="#c1a6ff" opacity=".24"/>
+ <rect class="progress" x="34" y="193" width="692" height="3" rx="1.5" fill="url(#line)"/>
+ <g transform="translate(34 214)">
+  <rect width="132" height="34" rx="9" fill="#191738" stroke="#8f7dbb" stroke-opacity=".52"/>
+  <rect class="active initial" style="animation-delay:0s" width="132" height="34" rx="9" fill="#83e7ff" fill-opacity=".26" stroke="#83e7ff"/>
+  <text x="66" y="23" text-anchor="middle" font-size="18" fill="#f0ebff" font-weight="700">UI</text>
+ </g>
+ <g transform="translate(174 214)">
+  <rect width="132" height="34" rx="9" fill="#191738" stroke="#8f7dbb" stroke-opacity=".52"/>
+  <rect class="active" style="animation-delay:-16s" width="132" height="34" rx="9" fill="#c2a8ff" fill-opacity=".26" stroke="#c2a8ff"/>
+  <text x="66" y="23" text-anchor="middle" font-size="18" fill="#f0ebff" font-weight="700">Backend</text>
+ </g>
+ <g transform="translate(314 214)">
+  <rect width="132" height="34" rx="9" fill="#191738" stroke="#8f7dbb" stroke-opacity=".52"/>
+  <rect class="active" style="animation-delay:-12s" width="132" height="34" rx="9" fill="#7cf5ce" fill-opacity=".26" stroke="#7cf5ce"/>
+  <text x="66" y="23" text-anchor="middle" font-size="18" fill="#f0ebff" font-weight="700">Data</text>
+ </g>
+ <g transform="translate(454 214)">
+  <rect width="132" height="34" rx="9" fill="#191738" stroke="#8f7dbb" stroke-opacity=".52"/>
+  <rect class="active" style="animation-delay:-8s" width="132" height="34" rx="9" fill="#ffc0f2" fill-opacity=".26" stroke="#ffc0f2"/>
+  <text x="66" y="23" text-anchor="middle" font-size="18" fill="#f0ebff" font-weight="700">IoT</text>
+ </g>
+ <g transform="translate(594 214)">
+  <rect width="132" height="34" rx="9" fill="#191738" stroke="#8f7dbb" stroke-opacity=".52"/>
+  <rect class="active" style="animation-delay:-4s" width="132" height="34" rx="9" fill="#ffdb9c" fill-opacity=".26" stroke="#ffdb9c"/>
+  <text x="66" y="23" text-anchor="middle" font-size="18" fill="#f0ebff" font-weight="700">Cloud</text>
+ </g>
+</g>
+<rect x=".75" y=".75" width="758.5" height="268.5" rx="23" fill="none" stroke="#aa92ec" stroke-opacity=".5" stroke-width="1.5"/>
+</svg>
