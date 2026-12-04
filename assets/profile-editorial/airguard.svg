@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="235" viewBox="0 0 760 235" role="img" aria-labelledby="title d">
+<title id="title">AirGuard</title><desc id="d">From ESP32 sensor readings to a live air-quality dashboard. ESP32, REACT, MONGODB, FLUTTER</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#122022"/><stop offset="1" stop-color="#10131F"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" stroke="#86F5CB" stroke-opacity=".12" fill="none"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#86F5CB" stop-opacity=".24"/><stop offset="1" stop-color="#86F5CB" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect width="760" height="235" rx="16"/></clipPath>
+</defs>
+<style>
+ .title{animation:titleInk 6s ease-in-out infinite}
+ .copy1{animation:lineInk 6s ease-in-out infinite}
+ .copy2{animation:lineInk 6s -3s ease-in-out infinite}
+ .tag{animation:tagGlow 4.8s ease-in-out infinite}
+ .orbit{transform-origin:0 0;animation:orbit 16s linear infinite}
+ .inkbar{stroke-dasharray:75 500;animation:guide 5.2s ease-in-out infinite}
+ @keyframes titleInk{0%,100%{fill:#F4FFF9}50%{fill:#86F5CB}}
+ @keyframes lineInk{0%,100%{fill:#C6DCD3}50%{fill:#F6FFF9}}
+ @keyframes tagGlow{0%,100%{opacity:.73}50%{opacity:1}}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes guide{0%,8%{stroke-dashoffset:76;opacity:0}32%,70%{opacity:.95}94%,100%{stroke-dashoffset:-385;opacity:0}}
+ @media(prefers-reduced-motion:reduce){.title,.copy1,.copy2,.tag,.orbit,.inkbar{animation:none}.inkbar{opacity:0}}
+</style>
+<g clip-path="url(#clip)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="760" height="235" fill="url(#bg)"/>
+ <rect x="523" width="237" height="235" fill="url(#grid)"/>
+ <ellipse cx="657" cy="105" rx="196" ry="121" fill="url(#glow)"/>
+ <path d="M0 0h760v4H0z" fill="#86F5CB" fill-opacity=".8"/>
+ <text x="32" y="37" font-size="16" font-weight="820" letter-spacing="1.6" fill="#86F5CB">IOT / FINAL-YEAR PROJECT</text>
+ <text class="title" x="29" y="92" font-size="56" font-weight="840" letter-spacing="-1.5" fill="#F4FFF9">AirGuard</text>
+ <path d="M32 106h451" stroke="#86F5CB" stroke-opacity=".24"/>
+ <path class="inkbar" d="M32 106h451" stroke="#86F5CB" stroke-width="2.4" stroke-linecap="round"/>
+ <text class="copy1" x="32" y="139" font-size="27" font-weight="660" fill="#C6DCD3">From ESP32 sensor readings to</text>
+ <text class="copy2" x="32" y="169" font-size="27" font-weight="660" fill="#C6DCD3">a live air-quality dashboard.</text>
+ <g class="tag" style="animation-delay:0s" transform="translate(32 188)"><rect width="73.5" height="29" rx="7" fill="#86F5CB" fill-opacity=".10" stroke="#86F5CB" stroke-opacity=".44"/><text x="13" y="20" font-size="15" font-weight="760" fill="#86F5CB">ESP32</text></g>
+<g class="tag" style="animation-delay:0.48s" transform="translate(116.5 188)"><rect width="73.5" height="29" rx="7" fill="#86F5CB" fill-opacity=".10" stroke="#86F5CB" stroke-opacity=".44"/><text x="13" y="20" font-size="15" font-weight="760" fill="#86F5CB">REACT</text></g>
+<g class="tag" style="animation-delay:0.96s" transform="translate(201 188)"><rect width="92.5" height="29" rx="7" fill="#86F5CB" fill-opacity=".10" stroke="#86F5CB" stroke-opacity=".44"/><text x="13" y="20" font-size="15" font-weight="760" fill="#86F5CB">MONGODB</text></g>
+<g class="tag" style="animation-delay:1.44s" transform="translate(304.5 188)"><rect width="92.5" height="29" rx="7" fill="#86F5CB" fill-opacity=".10" stroke="#86F5CB" stroke-opacity=".44"/><text x="13" y="20" font-size="15" font-weight="760" fill="#86F5CB">FLUTTER</text></g>
+ <g transform="translate(645 110)" color="#86F5CB"><path d="M-72 16h27l19-29 23 46 27-69 21 51h30" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><circle cx="2" cy="2" r="72" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="12 8" class="orbit"/></g>
+</g>
+<rect x=".5" y=".5" width="759" height="234" rx="16" fill="none" stroke="#86F5CB" stroke-opacity=".30"/>
+</svg>

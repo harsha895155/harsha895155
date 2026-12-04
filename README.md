@@ -2,7 +2,10 @@
 
 ![Harshavardhan Reddy, full-stack developer. Animated highlights: web apps, APIs, databases and IoT.](./assets/build-log/intro.svg)
 
-I build full-stack web apps with **React, Node.js, and Python**. My projects range from connecting ESP32 sensors to a live air-quality dashboard to building storefronts, budgeting tools, and notes apps. I'm a final-year B.Tech CSE student in Nellore, graduating in 2027.
+![I build for the web.. React interfaces, APIs and databases. Sometimes the data starts at a sensor.](./assets/profile-editorial/intro.svg)
+
+> **Full-stack developer · B.Tech CSE ’27 · Nellore, India**  
+> I work on the whole path from interface to database and deployment.
 
 **[Portfolio](https://harsha10003-portfolio.vercel.app/) · [Selected projects](#selected-projects) · [LinkedIn](https://www.linkedin.com/in/harshavardhanreddy-280392298/) · [Email](mailto:harshavardhan10003@gmail.com)**
 
@@ -21,21 +24,27 @@ I build full-stack web apps with **React, Node.js, and Python**. My projects ran
 
 ### 01 · AirGuard
 
-**Air-quality monitoring from sensor to dashboard.** My final-year project uses ESP32 nodes, an Express API, and MongoDB to collect readings. A React dashboard plots trends and flags alerts; a Flutter app connects to the same API.
+[![AirGuard. From ESP32 sensor readings to a live air-quality dashboard.](./assets/profile-editorial/airguard.svg)](https://airguard-hyperlocal.vercel.app/)
+
+**The build:** ESP32 nodes send readings to an Express API and MongoDB. A React dashboard visualizes trends and alerts, and a Flutter app uses the same API.
 
 `ESP32` `React` `Express` `MongoDB` `Flutter`  
 [Live demo](https://airguard-hyperlocal.vercel.app/) · [Source code](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System)
 
 ### 02 · VideStore
 
-**A storefront with a separate admin workflow.** Shoppers can filter the catalog, use the cart, and track orders. The admin dashboard handles inventory and orders, and Cloudinary stores product images.
+[![VideStore. A storefront on one side. Inventory and orders on the other.](./assets/profile-editorial/videstore.svg)](https://videstore-ten.vercel.app/)
+
+**The build:** A filterable catalog, cart and order tracking for shoppers, plus an admin dashboard for inventory and orders. Cloudinary stores product images.
 
 `React` `Node.js` `Express` `MongoDB` `Cloudinary`  
 [Live demo](https://videstore-ten.vercel.app/) · [Source code](https://github.com/harsha895155/VIDESTORE)
 
 ### 03 · Hollow
 
-**A mobile-friendly expense tracker.** Log income and expenses, set budgets by category, attach receipts, and export reports. Recharts presents spending trends; Capacitor supports the mobile build.
+[![Hollow. From receipts and transactions to budgets and spending charts.](./assets/profile-editorial/hollow.svg)](https://harsha895155.github.io/Hollow/)
+
+**The build:** Income and expense tracking, category budgets, receipt attachments and report exports, with Recharts for spending trends and Capacitor for mobile.
 
 `React` `Express` `Recharts` `Capacitor`  
 [Live demo](https://harsha895155.github.io/Hollow/) · [Source code](https://github.com/harsha895155/Hollow)
@@ -48,20 +57,24 @@ I build full-stack web apps with **React, Node.js, and Python**. My projects ran
 
 ### 04 · MindDesk
 
-**A digital notes workspace.** A web app for creating and organizing notes.  
+[![MindDesk. A focused workspace to create and organize notes.](./assets/profile-editorial/minddesk.svg)](https://mind-desk-system.vercel.app/)
+
+**The build:** A web app for creating and organizing notes.
 [Live demo](https://mind-desk-system.vercel.app/) · [Source code](https://github.com/harsha895155/Digital-Notes-Management-System)
 
 **Also on GitHub:** [FineTech / GRAMMPAY](https://github.com/harsha895155/FineTech), a banking demo with JWT-protected routes and bcrypt credential hashing · [Django blog](https://github.com/harsha895155/blog_folut-main), with publishing, comments, and tagging.
 
 ## Experience and education
 
-![Experience and education: internships, coursework, and credentials.](./assets/build-log/experience.svg)
+![Learning by building. Python and Django full-stack work. AWS training in ML, NLP and GenAI.](./assets/profile-editorial/experience.svg)
 
 - **AWS Generative AI Virtual Internship** · AICTE / EduSkills · Apr–Jun 2026. Covered machine learning, NLP, and generative AI foundations. Grade O (Outstanding).
 - **Python Full Stack Developer Virtual Internship** · EduSkills / APSCHE · Jan–Mar 2026. Built applications using Python, Django, SQL, and web technologies. Grade O (Outstanding).
 - **B.Tech, Computer Science & Engineering** · Geethanjali Institute of Science and Technology · 2023–2027.
 
 ### Selected credentials and highlights
+
+![Beyond the coursework. Cloud and NLP credentials, Java and SQL training, and a hackathon.](./assets/profile-editorial/credentials.svg)
 
 - [AWS Academy Graduate: Machine Learning for NLP](https://www.credly.com/go/kCg7it0n)
 - [Google Cloud: Introduction to Generative AI](https://coursera.org/verify/Q2TKBQ0LW3WE)
@@ -70,7 +83,7 @@ I build full-stack web apps with **React, Node.js, and Python**. My projects ran
 
 ## GitHub activity
 
-![GitHub activity: public repository data and a live contribution calendar.](./assets/build-log/activity.svg)
+![Follow the work. Repository data from GitHub’s API. Push dates are shown in UTC.](./assets/profile-editorial/activity.svg)
 
 <!-- PROFILE-STATS:START -->
 
@@ -117,7 +130,7 @@ These totals exclude this profile README repository and all private repositories
 
 ## Contact
 
-[![Open to software engineering roles. Explore the portfolio.](./assets/build-log/contact.svg)](https://harsha10003-portfolio.vercel.app/)
+[![Let’s build something. Open to software engineering internships and entry-level roles.](./assets/profile-editorial/contact.svg)](https://harsha10003-portfolio.vercel.app/)
 
 I'm open to **software engineering internships and entry-level roles**.
 
