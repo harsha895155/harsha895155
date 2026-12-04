@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="265" viewBox="0 0 780 265" role="img" aria-labelledby="art">
+<title id="art">Harshavardhan Reddy — Full-stack development, build log</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#0D2631"/><stop offset=".52" stop-color="#10213C"/><stop offset="1" stop-color="#131E37"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#CFFE80"/><stop offset=".55" stop-color="#80F0D2"/><stop offset="1" stop-color="#327276"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#63E6B2" stop-opacity=".27"/><stop offset="1" stop-color="#63E6B2" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#A2E4CF" stroke-opacity=".15"/></pattern>
+ <clipPath id="frame"><rect width="780" height="265" rx="18"/></clipPath>
+
+ <radialGradient id="ambient-aurora-a"><stop stop-color="#46C9BC" stop-opacity=".38"/><stop offset=".5" stop-color="#46C9BC" stop-opacity=".13"/><stop offset="1" stop-color="#46C9BC" stop-opacity="0"/></radialGradient>
+ <radialGradient id="ambient-aurora-b"><stop stop-color="#7186F0" stop-opacity=".43"/><stop offset=".55" stop-color="#7186F0" stop-opacity=".17"/><stop offset="1" stop-color="#7186F0" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ambient-ribbon" x1="0" y1=".4" x2="1" y2=".6"><stop stop-color="#46C9BC" stop-opacity="0"/><stop offset=".42" stop-color="#46C9BC" stop-opacity=".19"/><stop offset=".72" stop-color="#CFFF93" stop-opacity=".23"/><stop offset="1" stop-color="#7186F0" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+ .sweep{stroke-dasharray:120 900;animation:sweep 6s ease-in-out infinite}
+ .pulse{animation:pulse 3.6s ease-in-out infinite}
+ @keyframes sweep{0%,7%{stroke-dashoffset:125;opacity:0}24%,70%{opacity:.85}93%,100%{stroke-dashoffset:-780;opacity:0}}
+ @keyframes pulse{50%{opacity:.42}}
+ 
+ .orbit{transform-origin:688px 199px;animation:orbit 14s linear infinite}
+ .slide{opacity:0;animation:buildLogFrame 15s linear infinite}.first{opacity:1}
+ @keyframes orbit{to{transform:rotate(360deg)}}
+ @keyframes buildLogFrame{0%,28%{opacity:1;transform:translateY(0)}33%{opacity:0;transform:translateY(-5px)}96%{opacity:0;transform:translateY(5px)}100%{opacity:1;transform:translateY(0)}}
+
+ @media(prefers-reduced-motion:reduce){.sweep,.pulse,.orbit,.slide,.ring,.line{animation:none}}
+
+ .profile-glow-front{animation:profileGlowFront 13s -1s ease-in-out infinite alternate}
+ .profile-glow-back{animation:profileGlowBack 17s -2s ease-in-out infinite alternate}
+ .profile-ribbon{animation:profileRibbon 11s -0s ease-in-out infinite alternate}
+ .profile-dust{animation:profileDust 14s -0s ease-in-out infinite alternate}
+ @keyframes profileGlowFront{from{transform:translate(-122px,13px);opacity:.66}to{transform:translate(112px,-20px);opacity:1}}
+ @keyframes profileGlowBack{from{transform:translate(112px,-12px);opacity:.57}to{transform:translate(-129px,15px);opacity:.96}}
+ @keyframes profileRibbon{from{transform:translate(-60px,12px);opacity:.36}to{transform:translate(64px,-12px);opacity:.94}}
+ @keyframes profileDust{from{transform:translate(12px,12px);opacity:.28}to{transform:translate(-19px,-13px);opacity:.75}}
+ @media(prefers-reduced-motion:reduce){.profile-glow-front,.profile-glow-back,.profile-ribbon,.profile-dust{animation:none}.profile-ribbon{opacity:.42}}
+ 
+</style>
+<g clip-path="url(#frame)" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+ <rect width="780" height="265" fill="url(#base)"/>
+ <g role="presentation" aria-hidden="true">
+  <ellipse class="profile-glow-front" cx="608" cy="170" rx="328" ry="244" fill="url(#ambient-aurora-a)"/>
+  <ellipse class="profile-glow-back" cx="390" cy="27" rx="343" ry="231" fill="url(#ambient-aurora-b)"/>
+  <g class="profile-ribbon" fill="none" stroke="url(#ambient-ribbon)" stroke-linecap="round">
+   <path d="M-32 238.5Q226.2 58.3 397.8 132.5T855 76.85" stroke-width="45.050000000000004"/>
+   <path d="M-34 254.39999999999998Q234 74.2 413.40000000000003 145.75T856 98.05" stroke-width="1.45"/>
+  </g>
+  <g class="profile-dust" fill="#CFFF93"><circle cx="437" cy="27" r="1.7" opacity=".53"/><circle cx="616" cy="77" r="1.05" opacity=".32"/><circle cx="468" cy="127" r="1.05" opacity=".32"/><circle cx="647" cy="178" r="1.05" opacity=".53"/><circle cx="499" cy="228" r="1.7" opacity=".32"/><circle cx="679" cy="69" r="1.05" opacity=".32"/><circle cx="530" cy="119" r="1.05" opacity=".53"/><circle cx="710" cy="170" r="1.05" opacity=".32"/><circle cx="562" cy="220" r="1.7" opacity=".32"/><circle cx="741" cy="61" r="1.05" opacity=".53"/><circle cx="593" cy="111" r="1.05" opacity=".32"/><circle cx="445" cy="162" r="1.05" opacity=".32"/></g>
+ </g>
+ <path d="M0 0h780v3H0z" fill="url(#edge)"/>
+ 
+ <path d="M500 0h280v265H430z" fill="url(#grid)"/>
+ <ellipse cx="705" cy="145" rx="260" ry="166" fill="url(#glow)" class="pulse"/>
+ <circle cx="39" cy="44" r="5" fill="#CFFE80" class="pulse"/>
+ <text x="55" y="50" fill="#CFFE80" font-size="16" font-weight="760" letter-spacing="2.6">BUILD LOG / FULL-STACK DEVELOPER</text>
+ <text x="31" y="122" fill="#F2F8F3" font-size="58" font-weight="820" letter-spacing="-1.9">Harshavardhan Reddy</text>
+ <path d="M35 144h155" stroke="url(#edge)" stroke-width="3" stroke-linecap="round"/>
+ <g font-size="27" fill="#CBDFD8" font-weight="650">
+  <text x="34" y="185" class="slide first">Web apps · APIs · Databases</text>
+  <text x="34" y="185" class="slide" style="animation-delay:-10s">React · Node.js · Python</text>
+  <text x="34" y="185" class="slide" style="animation-delay:-5s">Dashboards · IoT · Cloud deployment</text>
+ </g>
+ <text x="34" y="230" fill="#B3C9C1" font-size="17" font-weight="670" letter-spacing=".9">B.TECH CSE ’27  /  NELLORE, INDIA</text>
+ <g class="orbit" fill="none">
+  <circle cx="688" cy="199" r="55" stroke="#80F0D2" stroke-opacity=".38" stroke-dasharray="32 14 5 9"/>
+  <circle cx="663" cy="150" r="4" fill="#CFFE80"/>
+ </g>
+ <path d="M35 255h710" stroke="#80F0D2" stroke-width="2" class="sweep"/>
+
+</g>
+<rect x=".5" y=".5" width="779" height="264" rx="18" fill="none" stroke="#47625A" stroke-opacity=".8"/>
+</svg>

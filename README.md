@@ -1,8 +1,6 @@
-# Harshavardhan Reddy
+<p><picture><img src="./assets/build-log/intro-aligned.svg" alt="Harshavardhan Reddy, full-stack developer. Animated highlights: web apps, APIs, databases and IoT." width="100%"></picture></p>
 
-<picture><img src="./assets/build-log/intro-aurora.svg" alt="Harshavardhan Reddy, full-stack developer. Animated highlights: web apps, APIs, databases and IoT."></picture>
-
-<picture><img src="./assets/profile-editorial/intro-aurora.svg" alt="I build for the web. React interfaces, APIs and databases. Sometimes the data starts at a sensor."></picture>
+<p><picture><img src="./assets/profile-editorial/intro-aligned.svg" alt="I build for the web. React interfaces, APIs and databases. Sometimes the data starts at a sensor." width="100%"></picture></p>
 
 > **Full-stack developer · B.Tech CSE ’27 · Nellore, India**  
 > I work on the whole path from interface to database and deployment.
@@ -11,7 +9,7 @@
 
 ## Technical toolkit
 
-<picture><img src="./assets/build-log/toolkit-aurora.svg" alt="Animated skills board: React, TypeScript, Tailwind CSS, Node.js, Express, Python, Django, MongoDB, PostgreSQL, SQL, Flutter, Capacitor and ESP32."></picture>
+<p><picture><img src="./assets/build-log/toolkit-aurora.svg" alt="Animated skills board: React, TypeScript, Tailwind CSS, Node.js, Express, Python, Django, MongoDB, PostgreSQL, SQL, Flutter, Capacitor and ESP32." width="100%"></picture></p>
 
 - **Frontend:** React, TypeScript, JavaScript, Vite, Tailwind CSS
 - **Backend and data:** Node.js, Express, Python, Django, REST APIs, MongoDB, PostgreSQL, SQL
@@ -20,11 +18,11 @@
 
 ## Selected projects
 
-<picture><img src="./assets/build-log/work-aurora.svg" alt="Selected builds: sensors, storefronts, finance and productivity."></picture>
+<p><picture><img src="./assets/build-log/work-aurora.svg" alt="Selected builds: sensors, storefronts, finance and productivity." width="100%"></picture></p>
 
 ### 01 · AirGuard
 
-<picture><img src="./assets/profile-editorial/airguard-aurora.svg" alt="AirGuard. From ESP32 sensor readings to a live air-quality dashboard."></picture>
+<p><picture><img src="./assets/profile-editorial/airguard-aurora.svg" alt="AirGuard. From ESP32 sensor readings to a live air-quality dashboard." width="100%"></picture></p>
 
 **The build:** ESP32 nodes send readings to an Express API and MongoDB. A React dashboard visualizes trends and alerts, and a Flutter app uses the same API.
 
@@ -33,7 +31,7 @@
 
 ### 02 · VideStore
 
-<picture><img src="./assets/profile-editorial/videstore-aurora.svg" alt="VideStore. A storefront on one side. Inventory and orders on the other."></picture>
+<p><picture><img src="./assets/profile-editorial/videstore-aurora.svg" alt="VideStore. A storefront on one side. Inventory and orders on the other." width="100%"></picture></p>
 
 **The build:** A filterable catalog, cart and order tracking for shoppers, plus an admin dashboard for inventory and orders. Cloudinary stores product images.
 
@@ -42,7 +40,7 @@
 
 ### 03 · Hollow
 
-<picture><img src="./assets/profile-editorial/hollow-aurora.svg" alt="Hollow. From receipts and transactions to budgets and spending charts."></picture>
+<p><picture><img src="./assets/profile-editorial/hollow-aurora.svg" alt="Hollow. From receipts and transactions to budgets and spending charts." width="100%"></picture></p>
 
 **The build:** Income and expense tracking, category budgets, receipt attachments and report exports, with Recharts for spending trends and Capacitor for mobile.
 
@@ -57,7 +55,7 @@
 
 ### 04 · MindDesk
 
-<picture><img src="./assets/profile-editorial/minddesk-aurora.svg" alt="MindDesk. A focused workspace to create and organize notes."></picture>
+<p><picture><img src="./assets/profile-editorial/minddesk-aurora.svg" alt="MindDesk. A focused workspace to create and organize notes." width="100%"></picture></p>
 
 **The build:** A web app for creating and organizing notes.
 
@@ -67,7 +65,7 @@
 
 ## Experience and education
 
-<picture><img src="./assets/profile-editorial/experience-aurora.svg" alt="Learning by building. Python and Django full-stack work. AWS training in ML, NLP and GenAI."></picture>
+<p><picture><img src="./assets/profile-editorial/experience-aurora.svg" alt="Learning by building. Python and Django full-stack work. AWS training in ML, NLP and GenAI." width="100%"></picture></p>
 
 - **AWS Generative AI Virtual Internship** · AICTE / EduSkills · Apr–Jun 2026. Covered machine learning, NLP, and generative AI foundations. Grade O (Outstanding).
 - **Python Full Stack Developer Virtual Internship** · EduSkills / APSCHE · Jan–Mar 2026. Built applications using Python, Django, SQL, and web technologies. Grade O (Outstanding).
@@ -75,7 +73,7 @@
 
 ### Selected credentials and highlights
 
-<picture><img src="./assets/profile-editorial/credentials-aurora.svg" alt="Beyond the coursework. Cloud and NLP credentials, Java and SQL training, and a hackathon."></picture>
+<p><picture><img src="./assets/profile-editorial/credentials-aurora.svg" alt="Beyond the coursework. Cloud and NLP credentials, Java and SQL training, and a hackathon." width="100%"></picture></p>
 
 - [AWS Academy Graduate: Machine Learning for NLP](https://www.credly.com/go/kCg7it0n)
 - [Google Cloud: Introduction to Generative AI](https://coursera.org/verify/Q2TKBQ0LW3WE)
@@ -84,7 +82,7 @@
 
 ## GitHub activity
 
-<picture><img src="./assets/profile-editorial/activity-aurora.svg" alt="Follow the work. Repository data from GitHub’s API. Push dates are shown in UTC."></picture>
+<p><picture><img src="./assets/profile-editorial/activity-aurora.svg" alt="Follow the work. Repository data from GitHub’s API. Push dates are shown in UTC." width="100%"></picture></p>
 
 <!-- PROFILE-STATS:START -->
 
@@ -131,7 +129,7 @@ These totals exclude this profile README repository and all private repositories
 
 ## Contact
 
-<picture><img src="./assets/profile-editorial/contact-aurora.svg" alt="Let’s build something. Open to software engineering internships and entry-level roles."></picture>
+<p><picture><img src="./assets/profile-editorial/contact-aurora.svg" alt="Let’s build something. Open to software engineering internships and entry-level roles." width="100%"></picture></p>
 
 I'm open to **software engineering internships and entry-level roles**.
 
