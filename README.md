@@ -154,7 +154,7 @@ A high-performance, full-stack financial operating system and mobile-ready app f
 
 ## 🛠️ Tech Stack
 
-![Animated skill tracks for frontend, backend, databases, and mobile and IoT](./assets/skills-motion.svg)
+![Animated skill tracks for frontend, backend, databases, and mobile and IoT](./assets/skills-motion-refresh.svg)
 
 <div align="center">
 
