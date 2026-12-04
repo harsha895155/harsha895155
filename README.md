@@ -1,10 +1,20 @@
 # Harshavardhan Reddy
 
-**Full-stack developer · B.Tech Computer Science & Engineering, Class of 2027**
+![Animated banner: Harshavardhan Reddy, full-stack developer. React, Node.js, Python, Flutter and ESP32.](./assets/profile-hero.svg)
 
-I build web apps with React, Node.js, and Python. My recent projects include an ESP32 air-quality dashboard, an e-commerce store, and a mobile-friendly expense tracker. I'm based in Nellore, India, and open to software engineering internships and entry-level roles.
+**B.Tech Computer Science & Engineering · Class of 2027 · Open to software engineering internships and entry-level roles**
 
 [Portfolio](https://harsha10003-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harshavardhanreddy-280392298/) · [Email](mailto:harshavardhan10003@gmail.com)
+
+## Technical skills
+
+![Animated skill tracks for frontend, backend, databases, mobile and IoT.](./assets/skills-motion.svg)
+
+- **Frontend:** React, JavaScript, TypeScript, Vite, Tailwind CSS · [VideStore](#videstore--fashion-e-commerce)
+- **Backend:** Node.js, Express, Python, Django, REST APIs · [Django blog](https://github.com/harsha895155/blog_folut-main)
+- **Databases:** MongoDB, PostgreSQL, SQL · [AirGuard](#airguard--hyperlocal-air-quality-monitoring)
+- **Mobile and IoT:** Flutter, Capacitor, ESP32 · [Hollow](#hollow--expense-tracker)
+- **Languages and tools:** Java, Git, GitHub Actions, Vercel
 
 ## Featured projects
 
@@ -27,12 +37,6 @@ A mobile-friendly app for tracking income and expenses, setting category budgets
 An authentication-focused update to a banking demo, with bcrypt credential hashing, JWT-protected routes, and PIN lockout.  
 **Stack:** React, Node.js, bcrypt, JWT  
 [Source code](https://github.com/harsha895155/FineTech)
-
-## Skills
-
-- **Frontend:** JavaScript, TypeScript, React, Vite, Tailwind CSS
-- **Backend and databases:** Node.js, Express, Python, Django, MongoDB, PostgreSQL
-- **Other tools:** Java, Git, Vercel, Flutter, ESP32
 
 ## Experience and education
 
