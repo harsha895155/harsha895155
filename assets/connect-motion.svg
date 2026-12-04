@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="100" viewBox="0 0 760 100" role="img" aria-labelledby="ctitle">
+<title id="ctitle">Open to software engineering internships</title>
+<style>.ring{transform-origin:56px 50px;animation:pulse 2.9s ease-out infinite}.dot{animation:glow 2.9s ease-in-out infinite}@keyframes pulse{0%{transform:scale(.6);opacity:.9}75%,100%{transform:scale(1.8);opacity:0}}@keyframes glow{50%{opacity:.55}}@media(prefers-reduced-motion:reduce){.ring,.dot{animation:none}}</style>
+<rect x="1" y="1" width="758" height="98" rx="16" fill="#1d1637" stroke="#9e87d5" stroke-opacity=".53"/>
+<circle class="ring" cx="56" cy="50" r="12" stroke="#8aefd8" fill="none" opacity=".45"/>
+<circle class="dot" cx="56" cy="50" r="8" fill="#8aefd8"/>
+<text x="83" y="46" font-family="system-ui,sans-serif" font-size="28" fill="#f6edff" font-weight="800">Open to software engineering internships</text>
+<text x="84" y="73" font-family="system-ui,sans-serif" font-size="19" fill="#ded0f6">Explore my portfolio or connect on LinkedIn</text>
+</svg>
