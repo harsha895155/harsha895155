@@ -20,9 +20,13 @@
 
 ---
 
+[![Animated skills spotlight: frontend, backend, databases, mobile and IoT, and cloud tooling](./assets/skills-spotlight.svg)](#%EF%B8%8F-tech-stack)
+
 **React · Node.js · Python · TypeScript · SQL** &nbsp; · &nbsp; [Explore my tech stack](#%EF%B8%8F-tech-stack)
 
 ## ⚡ Who Am I
+
+![](./assets/motion-divider.svg)
 
 > *"I don't just write code — I ship products that real people use."*
 
@@ -33,6 +37,8 @@ What sets me apart: I've shipped a **live, deployed e-commerce platform** (VideS
 ---
 
 ## 🏗️ What I've Built & Shipped
+
+![Animated project reel: AirGuard, VideStore, Hollow, and GRAMMPAY](./assets/project-reel.svg)
 
 <table>
 <tr>
@@ -134,6 +140,8 @@ A high-performance, full-stack financial operating system and mobile-ready app f
 
 ## 📂 All Public Repositories (Auto-Updated Daily)
 
+![](./assets/motion-divider.svg)
+
 <!-- REPOSITORIES:START -->
 
 > 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-04 14:59 UTC***
@@ -199,6 +207,8 @@ A high-performance, full-stack financial operating system and mobile-ready app f
 
 ## 📊 GitHub Stats
 
+![](./assets/motion-divider.svg)
+
 <!-- PROFILE-STATS:START -->
 
 ### Public project milestones
@@ -233,6 +243,8 @@ These totals exclude this profile README repository and all private repositories
 
 ## 💼 Internship Experience
 
+![](./assets/motion-divider.svg)
+
 <table>
 <tr>
 <td>
@@ -266,6 +278,8 @@ These totals exclude this profile README repository and all private repositories
 
 ## 📜 Certifications
 
+![](./assets/motion-divider.svg)
+
 | Domain | Certification | Issuer | Verify |
 |--------|--------------|--------|--------|
 | ☁️ Cloud | AWS Academy Graduate — ML for NLP Training Badge | AWS Academy | [Credly](https://www.credly.com/go/kCg7it0n) |
@@ -287,6 +301,8 @@ These totals exclude this profile README repository and all private repositories
 
 ## 🏅 Achievements
 
+![](./assets/motion-divider.svg)
+
 - 🥇 **100% score** in secondary education — Fathima Convent High School
 - 🏆 **Grade-O Outstanding × 2** — consecutive top-10% evaluations across two formal internships
 - ⚡ **48-Hour Hackathon** — Vibrant National-Level, Geethanjali Institute & Vaultsphere AI Technologies
@@ -297,6 +313,8 @@ These totals exclude this profile README repository and all private repositories
 ---
 
 ## 🤝 Let's Connect
+
+[![Open to software engineering internships: visit my portfolio](./assets/connect-motion.svg)](https://harsha10003-portfolio.vercel.app/)
 
 <div align="center">
 
