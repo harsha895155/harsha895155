@@ -1,6 +1,8 @@
 <p><picture><img src="./assets/build-log/intro-aligned.svg" alt="Harshavardhan Reddy, full-stack developer. Animated highlights: web apps, APIs, databases and IoT." width="100%"></picture></p>
 
-<p><picture><img src="./assets/profile-editorial/intro-aligned.svg" alt="I build for the web. React interfaces, APIs and databases. Sometimes the data starts at a sensor." width="100%"></picture></p>
+<p><picture><img src="./assets/profile-editorial/intro-no-fake-buttons.svg" alt="I build for the web. React interfaces, APIs and databases. Sometimes the data starts at a sensor." width="100%"></picture></p>
+
+[![React projects](./assets/profile-buttons/skill-react.svg)](#react-examples) [![Node.js projects](./assets/profile-buttons/skill-node.svg)](#nodejs-examples) [![Python projects](./assets/profile-buttons/skill-python.svg)](#python-examples)
 
 > **Full-stack developer · B.Tech CSE ’27 · Nellore, India**  
 > I work on the whole path from interface to database and deployment.
@@ -15,6 +17,18 @@
 - **Backend and data:** Node.js, Express, Python, Django, REST APIs, MongoDB, PostgreSQL, SQL
 - **Mobile and hardware:** Flutter, Capacitor, ESP32
 - **Languages and delivery:** Java, Git, GitHub Actions, Vercel, Render; training in AWS and Google Cloud
+
+### React examples
+
+[AirGuard’s dashboard](#01--airguard) for live charts and alerts, and [VideStore](#02--videstore) for a storefront and admin UI.
+
+### Node.js examples
+
+[AirGuard](#01--airguard) uses an Express API for sensor readings. [Hollow](#03--hollow) uses Express for its expense-tracking backend.
+
+### Python examples
+
+[View the Django blog source code](https://github.com/harsha895155/blog_folut-main) for a Python project with publishing, comments, and tagging.
 
 ## Selected projects
 
