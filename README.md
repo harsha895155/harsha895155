@@ -112,9 +112,11 @@ All public project repositories, with the available demos, language, stars, fork
 
 ## Coding profiles
 
-Highlights come directly from each platform. The daily refresh keeps the last verified figures if a source is temporarily unavailable.
+Your coding highlights, pulled directly from each platform. The cards update with the daily refresh and keep the last verified figures if a source is temporarily unavailable.
 
 ### LeetCode
+
+<p><picture><img src="./assets/dev-dashboard/coding-leetcode.svg" alt="" width="100%"></picture></p>
 
 <!-- CODING-LEETCODE:START -->
 
@@ -126,6 +128,8 @@ _Last verified: 2026-12-05 UTC · [LeetCode profile](https://leetcode.com/u/hars
 
 ### HackerRank
 
+<p><picture><img src="./assets/dev-dashboard/coding-hackerrank.svg" alt="" width="100%"></picture></p>
+
 <!-- CODING-HACKERRANK:START -->
 
 - **Java: 2 stars** · 8 solved in this track
@@ -136,6 +140,8 @@ _Last verified: 2026-12-05 UTC · [HackerRank profile](https://www.hackerrank.co
 <!-- CODING-HACKERRANK:END -->
 
 ### Codeforces
+
+<p><picture><img src="./assets/dev-dashboard/coding-codeforces.svg" alt="" width="100%"></picture></p>
 
 <!-- CODING-CODEFORCES:START -->
 

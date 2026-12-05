@@ -171,6 +171,7 @@ async function main() {
     if (marker.test(readme)) readme = readme.replace(marker, () => block);
   }
   readme = await require('./update-coding-highlights').updateCodingHighlights(readme);
+  require('./render-coding-cards').writeCodingCards(readme);
   fs.writeFileSync(README_PATH, readme, 'utf8');
   try {
     await require('./update-contributions').updateContributions(USERNAME);
