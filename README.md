@@ -96,13 +96,13 @@ All public project repositories, with the available demos, language, stars, fork
 
 <!-- REPOSITORIES:START -->
 
-> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-04 15:27 UTC***
+> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-05 05:44 UTC***
 
 | Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |
 |:---|:---|:---:|:---:|:---:|:---:|
+| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-12-04` |
 | [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
 | [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://airguard-hyperlocal.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
-| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-10-22` |
 | [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
 | [**blog_folut-main**](https://github.com/harsha895155/blog_folut-main) | A full-featured blogging platform built with Django 4.2 and Bootstrap 4. Supports complete CRUD for posts, commenting, like/dislike reactions via AJAX, tagging (django-taggit), draft/publish workflow, category filtering, user profiles with photo uploads, and AWS S3 media storage. Uses a clean service-layer architecture with class-based views. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | ⭐ 0 · 🍴 0 | `2026-07-06` |
 | [**VIDESTORE**](https://github.com/harsha895155/VIDESTORE) | Full-Stack Fashion E-Commerce Platform inspired by Zara/Nike with Razorpay & Cloudinary | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://videstore-ten.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-05-13` |
@@ -122,7 +122,7 @@ All public project repositories, with the available demos, language, stars, fork
 
 <!-- CODING-LEETCODE:START -->
 
-**48 problems solved** · 28 easy · 19 medium · 1 hard
+**49 problems solved** · 29 easy · 19 medium · 1 hard
 
 _Last verified: 2026-12-05 UTC · [LeetCode profile](https://leetcode.com/u/harsha10003/)._
 
@@ -345,9 +345,9 @@ These totals exclude this profile README repository and all private repositories
 <h3>Recent repository pushes (UTC)</h3>
 <p><picture><img src="./assets/dev-dashboard/section-stats-pushes.svg" alt="" width="100%"></picture></p>
 
+- [portfolio](https://github.com/harsha895155/portfolio): 2026-12-04
 - [Digital-Notes-Management-System](https://github.com/harsha895155/Digital-Notes-Management-System): 2026-12-02
 - [IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System): 2026-12-02
-- [portfolio](https://github.com/harsha895155/portfolio): 2026-10-22
 
 [View the live contribution calendar on GitHub](https://github.com/harsha895155#js-contribution-activity)
 
