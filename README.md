@@ -112,11 +112,13 @@ All public project repositories, with the available demos, language, stars, fork
 
 ## Coding profiles
 
-Your coding highlights, pulled directly from each platform. The cards update with the daily refresh and keep the last verified figures if a source is temporarily unavailable.
+<p><picture><img src="./assets/dev-dashboard/coding-header.svg" alt="" width="100%"></picture></p>
 
-### LeetCode
-
-<p><picture><img src="./assets/dev-dashboard/coding-leetcode.svg" alt="" width="100%"></picture></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>01 · LeetCode</h3>
+<p><picture><img src="./assets/dev-dashboard/coding-grid-leetcode.svg" alt="" width="100%"></picture></p>
 
 <!-- CODING-LEETCODE:START -->
 
@@ -126,9 +128,11 @@ _Last verified: 2026-12-05 UTC · [LeetCode profile](https://leetcode.com/u/hars
 
 <!-- CODING-LEETCODE:END -->
 
-### HackerRank
-
-<p><picture><img src="./assets/dev-dashboard/coding-hackerrank.svg" alt="" width="100%"></picture></p>
+<p><a href="https://leetcode.com/u/harsha10003/"><img src="./assets/dev-dashboard/coding-view-profile.svg" alt="View profile: LeetCode"></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>02 · HackerRank</h3>
+<p><picture><img src="./assets/dev-dashboard/coding-grid-hackerrank.svg" alt="" width="100%"></picture></p>
 
 <!-- CODING-HACKERRANK:START -->
 
@@ -139,9 +143,13 @@ _Last verified: 2026-12-05 UTC · [HackerRank profile](https://www.hackerrank.co
 
 <!-- CODING-HACKERRANK:END -->
 
-### Codeforces
-
-<p><picture><img src="./assets/dev-dashboard/coding-codeforces.svg" alt="" width="100%"></picture></p>
+<p><a href="https://www.hackerrank.com/profile/harsha936_"><img src="./assets/dev-dashboard/coding-view-profile.svg" alt="View profile: HackerRank"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>03 · Codeforces</h3>
+<p><picture><img src="./assets/dev-dashboard/coding-grid-codeforces.svg" alt="" width="100%"></picture></p>
 
 <!-- CODING-CODEFORCES:START -->
 
@@ -151,7 +159,19 @@ _Last verified: 2026-12-05 UTC · [Codeforces](https://codeforces.com/api/user.i
 
 <!-- CODING-CODEFORCES:END -->
 
-**Badges:** [Credly](https://www.credly.com/users/harsha10003/badges/credly) · [Coding profiles on my portfolio](https://harsha10003-portfolio.vercel.app/#coding-profiles)
+</td>
+<td width="50%" valign="top">
+<h3>04 · Credly</h3>
+<p><picture><img src="./assets/dev-dashboard/coding-grid-credly.svg" alt="" width="100%"></picture></p>
+
+<p>My public collection of earned badges and credentials.</p>
+
+<p><a href="https://www.credly.com/users/harsha10003/badges/credly"><img src="./assets/dev-dashboard/coding-view-profile.svg" alt="View badge collection: Credly"></a></p>
+</td>
+</tr>
+</table>
+
+Figures come directly from each coding platform and are refreshed daily. [See coding profiles on my portfolio](https://harsha10003-portfolio.vercel.app/#coding-profiles).
 
 ## Experience and education
 

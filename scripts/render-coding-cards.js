@@ -4,14 +4,16 @@ const path = require('node:path');
 
 const themes = {
   LEETCODE: {name:'LeetCode', tone:'#ffbb83', light:'#ffe5c7', dark:'#341b10', glyph:'LC', station:'01', file:'leetcode'},
-  HACKERRANK: {name:'HackerRank', tone:'#a2efc9', light:'#d7fae9', dark:'#112e28', glyph:'HR', station:'02', file:'hackerrank'},
-  CODEFORCES: {name:'Codeforces', tone:'#bacbff', light:'#e3e9ff', dark:'#20284b', glyph:'CF', station:'03', file:'codeforces'}
+  HACKERRANK: {name:'HackerRank', tone:'#ffe38b', light:'#fff1bf', dark:'#112e28', glyph:'HR', station:'02', file:'hackerrank'},
+  CODEFORCES: {name:'Codeforces', tone:'#aaf0c9', light:'#d6fae7', dark:'#17372a', glyph:'CF', station:'03', file:'codeforces'},
+  CREDLY: {name:'Credly', tone:'#ffbad8', light:'#ffe0ee', dark:'#4e263c', glyph:'CR', station:'04', file:'credly'}
 };
 const xml = s => String(s).replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 const text = (x,y,s,size,color,weight=600,mode='ui') => '<text x="'+x+'" y="'+y+'" fill="'+color+'" font-family="'+(mode==='mono'?'monospace':'Arial,sans-serif')+'" font-size="'+size+'" font-weight="'+weight+'">'+xml(s)+'</text>';
 const plural = (n,label) => n+' '+label+(String(n)==='1'?'':'s');
 
 function readHighlights(readme,key) {
+  if(key==='CREDLY')return {headline:'Public credentials',badges:['Earned badges']};
   const start='<!-- CODING-'+key+':START -->';
   const end='<!-- CODING-'+key+':END -->';
   const i=readme.indexOf(start), j=readme.indexOf(end,i+start.length);
@@ -38,25 +40,26 @@ function readHighlights(readme,key) {
 
 function drawCard(theme, info) {
   const {name,tone,light,dark,glyph,station}=theme;
-  let pos=34;
-  const badgeText=info.badges.map(b=>{
-    const v=b.length>24?b.slice(0,22)+'…':b;
-    const w=24+v.length*8;
-    const x=pos;pos+=w+8;
-    return pos<610 ? '<rect x="'+x+'" y="121" width="'+w+'" height="31" rx="8" fill="'+dark+'"/>'+text(x+12,142,v,15,light,700) : '';
+  let x=34;
+  const badges=info.badges.slice(0,3).map(label=>{
+    const v=label.length>25 ? label.slice(0,23)+'…' : label;
+    const w=28+v.length*10;
+    if(x+w>715)return '';
+    const tag='<rect x="'+x+'" y="105" width="'+w+'" height="22" rx="7" fill="'+dark+'"/>'+text(x+10,121,v,15,light,700);
+    x+=w+8;
+    return tag;
   }).join('');
-  const pill = info.badges.length ? badgeText : text(34,142,'PUBLIC PLATFORM DATA',15,dark,700,'mono');
-  return '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="178" viewBox="0 0 640 178" role="img" aria-labelledby="title desc"><title id="title">'+xml(name)+'</title><desc id="desc">'+xml([info.headline,...info.badges].join('. '))+'</desc>'+
-    '<defs><linearGradient id="bg"><stop stop-color="'+light+'"/><stop offset="1" stop-color="'+tone+'"/></linearGradient><linearGradient id="sweep"><stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white" stop-opacity=".33"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0v22" fill="none" stroke="'+dark+'" stroke-opacity=".13"/></pattern><clipPath id="box"><rect x="8" y="8" width="624" height="162" rx="19"/></clipPath></defs>'+
-    '<style>.sweep{animation:move 7s ease-in-out infinite}.ring{transform-origin:558px 76px;animation:spin 13s linear infinite}.dot{animation:pulse 3s ease-in-out infinite}@keyframes move{0%,8%{transform:translateX(-155px)}56%,100%{transform:translateX(680px)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){.sweep,.ring,.dot{animation:none}.sweep{display:none}}</style>'+
-    '<rect x="1" y="1" width="638" height="176" rx="24" fill="#101629" stroke="#495470"/><g clip-path="url(#box)"><rect x="8" y="8" width="624" height="162" rx="19" fill="url(#bg)"/><rect x="8" y="8" width="624" height="162" fill="url(#grid)"/><path class="sweep" d="M0 0h92l90 178H90Z" fill="url(#sweep)"/></g>'+
-    '<rect x="34" y="27" width="35" height="26" rx="7" fill="'+dark+'"/>'+text(42,45,station,15,light,700,'mono')+text(80,47,name,24,dark,800)+text(34,103,info.headline,39,'#111829',800)+pill+
-    '<circle cx="558" cy="76" r="44" fill="'+dark+'"/><circle class="ring" cx="558" cy="76" r="34" fill="none" stroke="'+tone+'" stroke-width="2" stroke-dasharray="27 9 6 8"/><circle class="dot" cx="590" cy="53" r="4" fill="'+light+'"/>'+text(540,83,glyph,22,light,800,'mono')+'</svg>\n';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="860" height="151" viewBox="0 0 860 151" role="img" aria-labelledby="title desc"><title id="title">'+xml(name)+'</title><desc id="desc">'+xml([info.headline,...info.badges].join('. '))+'</desc>'+
+    '<defs><linearGradient id="bg"><stop stop-color="'+light+'"/><stop offset="1" stop-color="'+tone+'"/></linearGradient><linearGradient id="sweep"><stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white" stop-opacity=".35"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><clipPath id="box"><rect x="17" y="13" width="826" height="124" rx="16"/></clipPath></defs>'+
+    '<style>.sweep{animation:move 7s ease-in-out infinite}.ring{transform-origin:786px 74px;animation:spin 13s linear infinite}@keyframes move{0%,8%{transform:translateX(-155px)}56%,100%{transform:translateX(880px)}}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.sweep,.ring{animation:none}.sweep{display:none}}</style>'+
+    '<rect x="2" y="2" width="856" height="147" rx="24" fill="#141829" stroke="#3a4561"/><g clip-path="url(#box)"><rect x="17" y="13" width="826" height="124" rx="16" fill="url(#bg)"/><path class="sweep" d="M0 0h92l90 151H90Z" fill="url(#sweep)"/></g>'+
+    '<rect x="34" y="28" width="47" height="30" rx="9" fill="'+dark+'"/>'+text(46,50,station,17,light,700,'mono')+text(94,56,name,34,'#111729',800)+text(35,93,info.headline,22,dark,700)+badges+
+    '<circle cx="786" cy="74" r="37" fill="'+dark+'"/><circle class="ring" cx="786" cy="74" r="27" fill="none" stroke="'+tone+'" stroke-width="2" stroke-dasharray="27 9 6 8"/>'+text(772,81,glyph,21,light,800,'mono')+'</svg>\n';
 }
 
 function writeCodingCards(readme, dir=path.join(__dirname,'..','assets','dev-dashboard')) {
   for(const [key,theme] of Object.entries(themes)){
-    const out=path.join(dir,'coding-'+theme.file+'.svg');
+    const out=path.join(dir,'coding-grid-'+theme.file+'.svg');
     const fresh=drawCard(theme,readHighlights(readme,key));
     if(!fs.existsSync(out)||fs.readFileSync(out,'utf8')!==fresh)fs.writeFileSync(out,fresh,'utf8');
   }
