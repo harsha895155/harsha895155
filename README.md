@@ -2,6 +2,8 @@
 
 [![Portfolio](./assets/dev-dashboard/button-portfolio.svg)](https://harsha10003-portfolio.vercel.app/) [![Selected projects](./assets/dev-dashboard/button-projects.svg)](#selected-projects) [![LinkedIn](./assets/dev-dashboard/button-linkedin.svg)](https://www.linkedin.com/in/harshavardhanreddy-280392298/) [![GitHub calendar](./assets/dev-dashboard/button-calendar.svg)](#github-activity) [![Email](./assets/profile-buttons/email.svg)](mailto:harshavardhan10003@gmail.com)
 
+[Complete repository overview](#complete-repository-overview) · [Coding profiles](#coding-profiles)
+
 ## Quick intro
 
 <p><picture><img src="./assets/dev-dashboard/chat.svg" alt="A chat-style introduction: full-stack apps and live dashboards, from interface to data." width="100%"></picture></p>
@@ -88,6 +90,36 @@ I build full-stack applications from database design to deployment: React interf
 - **[FineTech / GRAMMPAY](https://github.com/harsha895155/FineTech):** Banking dashboard security rebuild. Replaced plaintext credentials with bcrypt hashing, added JWT-protected routes and PIN lockout, and reworked authorization for the transfer flow and other protected routes. Built with React, JavaScript, Node.js, bcrypt, and JWT.
 - **[Django blog](https://github.com/harsha895155/blog_folut-main):** Publishing and drafts, comments, reactions, tagging, and AWS S3 media storage.
 
+## Complete repository overview
+
+All public project repositories, with the available demos, language, stars, forks, and last push. This excludes private repositories and this profile README repository.
+
+<!-- REPOSITORIES:START -->
+
+> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-04 15:27 UTC***
+
+| Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |
+|:---|:---|:---:|:---:|:---:|:---:|
+| [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
+| [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://airguard-hyperlocal.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
+| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-10-22` |
+| [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
+| [**blog_folut-main**](https://github.com/harsha895155/blog_folut-main) | A full-featured blogging platform built with Django 4.2 and Bootstrap 4. Supports complete CRUD for posts, commenting, like/dislike reactions via AJAX, tagging (django-taggit), draft/publish workflow, category filtering, user profiles with photo uploads, and AWS S3 media storage. Uses a clean service-layer architecture with class-based views. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | ⭐ 0 · 🍴 0 | `2026-07-06` |
+| [**VIDESTORE**](https://github.com/harsha895155/VIDESTORE) | Full-Stack Fashion E-Commerce Platform inspired by Zara/Nike with Razorpay & Cloudinary | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://videstore-ten.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-05-13` |
+| [**FineTech**](https://github.com/harsha895155/FineTech) | FinTech Banking Dashboard with hardened JWT authentication & bcrypt security | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | — | ⭐ 1 · 🍴 0 | `2026-03-02` |
+
+<!-- REPOSITORIES:END -->
+
+## Coding profiles
+
+| Platform | My profile |
+| :-- | :-- |
+| LeetCode | [harsha10003](https://leetcode.com/u/harsha10003/) |
+| Codeforces | [harsha895155](https://codeforces.com/profile/harsha895155) |
+| HackerRank | [harsha936_](https://www.hackerrank.com/profile/harsha936_) |
+
+**Badges:** [Credly](https://www.credly.com/users/harsha10003/badges/credly) · [Coding profiles on my portfolio](https://harsha10003-portfolio.vercel.app/#coding-profiles)
+
 ## Experience and education
 
 <p><picture><img src="./assets/dev-dashboard/experience.svg" alt="Experience, education, and professional credentials." width="100%"></picture></p>
@@ -140,26 +172,7 @@ These totals exclude this profile README repository and all private repositories
 
 <!-- PROFILE-STATS:END -->
 
-<details>
-<summary>All public project repositories and demo links</summary>
 
-<!-- REPOSITORIES:START -->
-
-> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-04 15:27 UTC***
-
-| Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |
-|:---|:---|:---:|:---:|:---:|:---:|
-| [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
-| [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://airguard-hyperlocal.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
-| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-10-22` |
-| [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
-| [**blog_folut-main**](https://github.com/harsha895155/blog_folut-main) | A full-featured blogging platform built with Django 4.2 and Bootstrap 4. Supports complete CRUD for posts, commenting, like/dislike reactions via AJAX, tagging (django-taggit), draft/publish workflow, category filtering, user profiles with photo uploads, and AWS S3 media storage. Uses a clean service-layer architecture with class-based views. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | ⭐ 0 · 🍴 0 | `2026-07-06` |
-| [**VIDESTORE**](https://github.com/harsha895155/VIDESTORE) | Full-Stack Fashion E-Commerce Platform inspired by Zara/Nike with Razorpay & Cloudinary | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://videstore-ten.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-05-13` |
-| [**FineTech**](https://github.com/harsha895155/FineTech) | FinTech Banking Dashboard with hardened JWT authentication & bcrypt security | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | — | ⭐ 1 · 🍴 0 | `2026-03-02` |
-
-<!-- REPOSITORIES:END -->
-
-</details>
 
 ## Contact
 
