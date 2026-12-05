@@ -177,27 +177,143 @@ Figures come directly from each coding platform and are refreshed daily. [See co
 
 <p><picture><img src="./assets/dev-dashboard/experience.svg" alt="Experience, education, and professional credentials." width="100%"></picture></p>
 
-- **AWS Generative AI Virtual Internship** · AICTE / EduSkills · Apr–Jun 2026. An eight-week remote program covering Amazon SageMaker, XGBoost, NLP, prompt engineering, and responsible AI through the AWS Academy curriculum. **Grade O (Outstanding), top 10% score band (90–100/100).**
-- **Python Full Stack Developer Virtual Internship** · EduSkills / APSCHE · Jan–Mar 2026. A 10-week, 120-hour remote program covering Python, Django, SQL, HTML, CSS, JavaScript, jQuery, and Git, with evaluated projects and module assessments. **Grade O (Outstanding), top 10% score band (90–100/100).**
-- **B.Tech, Computer Science & Engineering** · Geethanjali Institute of Science and Technology · 2023–2027.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>01 · AWS Generative AI Virtual Internship</h4>
+<p><picture><img src="./assets/dev-dashboard/section-experience-aws.svg" alt="" width="100%"></picture></p>
+
+**AWS Generative AI Virtual Internship** · AICTE / EduSkills · Apr–Jun 2026. An eight-week remote program covering Amazon SageMaker, XGBoost, NLP, prompt engineering, and responsible AI through the AWS Academy curriculum. **Grade O (Outstanding), top 10% score band (90–100/100).**
+
+</td>
+<td width="50%" valign="top">
+<h4>02 · Python Full Stack Developer Virtual Internship</h4>
+<p><picture><img src="./assets/dev-dashboard/section-experience-python.svg" alt="" width="100%"></picture></p>
+
+**Python Full Stack Developer Virtual Internship** · EduSkills / APSCHE · Jan–Mar 2026. A 10-week, 120-hour remote program covering Python, Django, SQL, HTML, CSS, JavaScript, jQuery, and Git, with evaluated projects and module assessments. **Grade O (Outstanding), top 10% score band (90–100/100).**
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h4>03 · B.Tech, Computer Science &amp; Engineering</h4>
+<p><picture><img src="./assets/dev-dashboard/section-education-btech.svg" alt="" width="100%"></picture></p>
+
+**B.Tech, Computer Science & Engineering** · Geethanjali Institute of Science and Technology · 2023–2027.
+
+</td>
+</tr>
+</table>
 
 ### Certifications
 
-- **Cloud:** [AWS Academy Machine Learning for NLP](https://www.credly.com/go/kCg7it0n) · AWS Cloud Computing (APSSDC) · Google Cloud Computing Foundations & Generative AI (GDSC, eight courses).
-- **Google Cloud / Coursera:** [Introduction to Generative AI](https://coursera.org/verify/Q2TKBQ0LW3WE) · [Introduction to Large Language Models](https://coursera.org/verify/QT5BESYQBKGF) · [Introduction to Responsible AI](https://coursera.org/verify/AS6TIAD3EVQN).
-- **Infosys Springboard:** Basics of Python · Explore Machine Learning using Python · Introduction to AI, Deep Learning, and NLP. [Issuer verification portal](https://verify.onwingspan.com/).
-- **IIT Bombay Spoken Tutorial:** Java (85%) · PostgreSQL (90%).
-- **NPTEL:** Natural Language Processing, Elite (IIT Kharagpur, 60%) · Quantum Computing: Algorithms & Qiskit (IIT Madras, 47%).
-- **Udemy:** [Conflict Resolution in Leadership & Talent Management](https://ude.my/UC-6611d901-33c5-4e6c-9184-2cabec503adf).
+<p><picture><img src="./assets/dev-dashboard/section-certifications.svg" alt="" width="100%"></picture></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>01 · Cloud</h4>
+<p><picture><img src="./assets/dev-dashboard/section-cert-cloud.svg" alt="" width="100%"></picture></p>
+
+**Cloud:** [AWS Academy Machine Learning for NLP](https://www.credly.com/go/kCg7it0n) · AWS Cloud Computing (APSSDC) · Google Cloud Computing Foundations & Generative AI (GDSC, eight courses).
+
+</td>
+<td width="50%" valign="top">
+<h4>02 · Google Cloud / Coursera</h4>
+<p><picture><img src="./assets/dev-dashboard/section-cert-coursera.svg" alt="" width="100%"></picture></p>
+
+**Google Cloud / Coursera:** [Introduction to Generative AI](https://coursera.org/verify/Q2TKBQ0LW3WE) · [Introduction to Large Language Models](https://coursera.org/verify/QT5BESYQBKGF) · [Introduction to Responsible AI](https://coursera.org/verify/AS6TIAD3EVQN).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>03 · Infosys Springboard</h4>
+<p><picture><img src="./assets/dev-dashboard/section-cert-infosys.svg" alt="" width="100%"></picture></p>
+
+**Infosys Springboard:** Basics of Python · Explore Machine Learning using Python · Introduction to AI, Deep Learning, and NLP. [Issuer verification portal](https://verify.onwingspan.com/).
+
+</td>
+<td width="50%" valign="top">
+<h4>04 · IIT Bombay Spoken Tutorial</h4>
+<p><picture><img src="./assets/dev-dashboard/section-cert-iitb.svg" alt="" width="100%"></picture></p>
+
+**IIT Bombay Spoken Tutorial:** Java (85%) · PostgreSQL (90%).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>05 · NPTEL</h4>
+<p><picture><img src="./assets/dev-dashboard/section-cert-nptel.svg" alt="" width="100%"></picture></p>
+
+**NPTEL:** Natural Language Processing, Elite (IIT Kharagpur, 60%) · Quantum Computing: Algorithms & Qiskit (IIT Madras, 47%).
+
+</td>
+<td width="50%" valign="top">
+<h4>06 · Udemy</h4>
+<p><picture><img src="./assets/dev-dashboard/section-cert-udemy.svg" alt="" width="100%"></picture></p>
+
+**Udemy:** [Conflict Resolution in Leadership & Talent Management](https://ude.my/UC-6611d901-33c5-4e6c-9184-2cabec503adf).
+
+</td>
+</tr>
+</table>
 
 ### Achievements
 
-- **Grade O (Outstanding)** in both structured internships.
-- **48-hour Vibrant national-level hackathon** · Geethanjali Institute and Vaultsphere AI Technologies.
-- **100% score** in secondary education · Fathima Convent High School
-- **Cynosure 2k24** · Technical Quiz & Symposium, Sri Venkateswara University College of Engineering
-- **Industrial Visit Certificate** · BICS Global (2025)
-- **Outstanding Achievement Award** · AWS Student Builder Group, Geethanjali Institute
+<p><picture><img src="./assets/dev-dashboard/section-achievements.svg" alt="" width="100%"></picture></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>01 · Grade O (Outstanding)</h4>
+<p><picture><img src="./assets/dev-dashboard/section-win-grade-o.svg" alt="" width="100%"></picture></p>
+
+**Grade O (Outstanding)** in both structured internships.
+
+</td>
+<td width="50%" valign="top">
+<h4>02 · Vibrant national-level hackathon</h4>
+<p><picture><img src="./assets/dev-dashboard/section-win-hackathon.svg" alt="" width="100%"></picture></p>
+
+**48-hour Vibrant national-level hackathon** · Geethanjali Institute and Vaultsphere AI Technologies.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>03 · 100% in secondary education</h4>
+<p><picture><img src="./assets/dev-dashboard/section-win-school.svg" alt="" width="100%"></picture></p>
+
+**100% score** in secondary education · Fathima Convent High School
+
+</td>
+<td width="50%" valign="top">
+<h4>04 · Cynosure 2k24</h4>
+<p><picture><img src="./assets/dev-dashboard/section-win-cynosure.svg" alt="" width="100%"></picture></p>
+
+**Cynosure 2k24** · Technical Quiz & Symposium, Sri Venkateswara University College of Engineering
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>05 · Industrial Visit Certificate</h4>
+<p><picture><img src="./assets/dev-dashboard/section-win-visit.svg" alt="" width="100%"></picture></p>
+
+**Industrial Visit Certificate** · BICS Global (2025)
+
+</td>
+<td width="50%" valign="top">
+<h4>06 · Outstanding Achievement Award</h4>
+<p><picture><img src="./assets/dev-dashboard/section-win-award.svg" alt="" width="100%"></picture></p>
+
+**Outstanding Achievement Award** · AWS Student Builder Group, Geethanjali Institute
+
+</td>
+</tr>
+</table>
 
 ## GitHub activity
 
@@ -205,23 +321,39 @@ Figures come directly from each coding platform and are refreshed daily. [See co
 
 <!-- PROFILE-STATS:START -->
 
-### Public project milestones
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Public project milestones</h3>
+<p><picture><img src="./assets/dev-dashboard/section-stats-milestones.svg" alt="" width="100%"></picture></p>
 
 ![Public projects: 7](https://img.shields.io/badge/Public%20projects-7-164A43?style=flat-square) ![Stars received: 4](https://img.shields.io/badge/Stars%20received-4-164A43?style=flat-square) ![Forks: 0](https://img.shields.io/badge/Forks-0-164A43?style=flat-square)
 
 These totals exclude this profile README repository and all private repositories.
 
-### Primary languages by repository
+</td>
+<td width="50%" valign="top">
+<h3>Primary languages by repository</h3>
+<p><picture><img src="./assets/dev-dashboard/section-stats-languages.svg" alt="" width="100%"></picture></p>
 
 **JavaScript** 5 · **HTML** 1 · **Python** 1
 
-### Recent repository pushes (UTC)
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>Recent repository pushes (UTC)</h3>
+<p><picture><img src="./assets/dev-dashboard/section-stats-pushes.svg" alt="" width="100%"></picture></p>
 
 - [Digital-Notes-Management-System](https://github.com/harsha895155/Digital-Notes-Management-System): 2026-12-02
 - [IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System): 2026-12-02
 - [portfolio](https://github.com/harsha895155/portfolio): 2026-10-22
 
 [View the live contribution calendar on GitHub](https://github.com/harsha895155#js-contribution-activity)
+
+</td>
+</tr>
+</table>
 
 <!-- PROFILE-STATS:END -->
 

@@ -118,7 +118,7 @@ function buildStats(repos) {
   const recent = [...projects].filter(r => formatDate(r.pushed_at) !== '—')
     .sort((a,b) => Date.parse(b.pushed_at) - Date.parse(a.pushed_at)).slice(0, 3)
     .map(r => '- [' + r.name + '](' + r.html_url + '): ' + formatDate(r.pushed_at)).join('\n');
-  return withMarkers('PROFILE-STATS',
+  return withMarkers('PROFILE-STATS', require('./profile-stats-grid').renderProfileStatsGrid(
     '### Public project milestones\n\n' +
     badge('Public projects', projects.length) + ' ' +
     badge('Stars received', sum('stargazers_count')) + ' ' +
@@ -126,7 +126,7 @@ function buildStats(repos) {
     'These totals exclude this profile README repository and all private repositories.\n\n' +
     '### Primary languages by repository\n\n' + breakdown + '\n\n' +
     '### Recent repository pushes (UTC)\n\n' + (recent || 'No dated pushes available.') + '\n\n' +
-    '[View the live contribution calendar on GitHub](https://github.com/' + USERNAME + '#js-contribution-activity)');
+    '[View the live contribution calendar on GitHub](https://github.com/' + USERNAME + '#js-contribution-activity)'));
 }
 
 function buildHollowStats(repos) {
