@@ -7,7 +7,7 @@
 <p><picture><img src="./assets/dev-dashboard/chat.svg" alt="A chat-style introduction: full-stack apps and live dashboards, from interface to data." width="100%"></picture></p>
 
 **Full-stack developer · B.Tech CSE ’27 · Nellore, India**
-I build React interfaces, APIs in Node.js and Python, and dashboards for data from connected devices.
+I build full-stack applications from database design to deployment: React interfaces, APIs in Node.js and Python, and dashboards for data from connected devices. I'm open to remote and on-site software engineering opportunities.
 
 ## Technical toolkit
 
@@ -15,10 +15,11 @@ I build React interfaces, APIs in Node.js and Python, and dashboards for data fr
 
 [![React projects](./assets/dev-dashboard/button-react.svg)](#react-examples) [![Node.js projects](./assets/dev-dashboard/button-node.svg)](#nodejs-examples) [![Python projects](./assets/dev-dashboard/button-python.svg)](#python-examples)
 
-- **Frontend:** React, TypeScript, JavaScript, Vite, Tailwind CSS
+- **Frontend:** React, TypeScript, JavaScript, HTML5, CSS3, Vite, Tailwind CSS, Bootstrap
 - **Backend and data:** Node.js, Express, Python, Django, REST APIs, MongoDB, PostgreSQL, SQL
 - **Mobile and hardware:** Flutter, Capacitor, ESP32
-- **Languages and delivery:** Java, Git, GitHub Actions, Vercel, Render; training in AWS and Google Cloud
+- **Languages and delivery:** Java, C, Git, GitHub Actions, Vercel, Render
+- **Cloud and AI/ML training:** AWS, Amazon SageMaker, Google Cloud
 
 ### React examples
 
@@ -41,15 +42,15 @@ I build React interfaces, APIs in Node.js and Python, and dashboards for data fr
 <td width="50%" valign="top">
 <h3><a name="01--airguard"></a>01 · AirGuard</h3>
 <p><picture><img src="./assets/dev-dashboard/airguard.svg" alt="01 · AirGuard project artwork." width="100%"></picture></p>
-<p>Live air quality, charts, and alerts from ESP32 sensors.</p>
-<p><code>React · Express · MongoDB · Flutter</code></p>
+<p><strong>Final-year project.</strong> ESP32 nodes with MQ135 and DHT22 sensors send readings to a Node.js/Express REST API and MongoDB time-series storage. A React/Vite dashboard shows live charts and alerts with Recharts, and a Flutter app uses the same API.</p>
+<p><code>ESP32 · React · Vite · Recharts · Node.js · Express · MongoDB · Flutter</code></p>
 <p><a href="https://airguard-hyperlocal.vercel.app/"><img src="./assets/dev-dashboard/button-demo.svg" alt="Live demo: 01 · AirGuard"></a> <a href="https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System"><img src="./assets/dev-dashboard/button-code.svg" alt="Source code: 01 · AirGuard"></a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a name="02--videstore"></a>02 · VideStore</h3>
 <p><picture><img src="./assets/dev-dashboard/videstore.svg" alt="02 · VideStore project artwork." width="100%"></picture></p>
-<p>A filterable storefront and an admin dashboard for inventory and orders.</p>
-<p><code>React · Node.js · Cloudinary</code></p>
+<p>A filterable fashion storefront with cart, wishlist, and order tracking. The admin dashboard handles inventory and orders. Includes Razorpay and Stripe integrations, Cloudinary product images, and role-based JWT authentication.</p>
+<p><code>React · Vite · Tailwind CSS · Node.js · Express · MongoDB · Cloudinary</code></p>
 <p><a href="https://videstore-ten.vercel.app/"><img src="./assets/dev-dashboard/button-demo.svg" alt="Live demo: 02 · VideStore"></a> <a href="https://github.com/harsha895155/VIDESTORE"><img src="./assets/dev-dashboard/button-code.svg" alt="Source code: 02 · VideStore"></a></p>
 </td>
 </tr>
@@ -57,8 +58,8 @@ I build React interfaces, APIs in Node.js and Python, and dashboards for data fr
 <td width="50%" valign="top">
 <h3><a name="03--hollow"></a>03 · Hollow</h3>
 <p><picture><img src="./assets/dev-dashboard/hollow.svg" alt="03 · Hollow project artwork." width="100%"></picture></p>
-<p>Budgeting, receipt attachments, spending charts, and reports.</p>
-<p><code>React · Express · Recharts · Capacitor</code></p>
+<p>Income and expense tracking with payment methods, receipt uploads, category budgets and threshold alerts. Includes Recharts spending trends, PDF/CSV exports, multi-currency support, and a PWA/Capacitor mobile build.</p>
+<p><code>React · Vite · Tailwind CSS · Node.js · Express · Recharts · Capacitor</code></p>
 <p><a href="https://harsha895155.github.io/Hollow/"><img src="./assets/dev-dashboard/button-demo.svg" alt="Live demo: 03 · Hollow"></a> <a href="https://github.com/harsha895155/Hollow"><img src="./assets/dev-dashboard/button-code.svg" alt="Source code: 03 · Hollow"></a></p>
 </td>
 <td width="50%" valign="top">
@@ -77,24 +78,36 @@ I build React interfaces, APIs in Node.js and Python, and dashboards for data fr
 
 <!-- HOLLOW-STATS:END -->
 
-**Also on GitHub:** [FineTech / GRAMMPAY](https://github.com/harsha895155/FineTech), a banking demo with JWT-protected routes and bcrypt credential hashing · [Django blog](https://github.com/harsha895155/blog_folut-main), with publishing, comments, and tagging.
+### More projects
+
+- **[FineTech / GRAMMPAY](https://github.com/harsha895155/FineTech):** Banking dashboard security rebuild. Replaced plaintext credentials with bcrypt hashing, added JWT-protected routes and PIN lockout, and fixed authorization in the transfer flow.
+- **[Django blog](https://github.com/harsha895155/blog_folut-main):** Publishing and drafts, comments, reactions, tagging, and AWS S3 media storage.
 
 ## Experience and education
 
 <p><picture><img src="./assets/dev-dashboard/experience.svg" alt="Experience, education, and professional credentials." width="100%"></picture></p>
 
-- **AWS Generative AI Virtual Internship** · AICTE / EduSkills · Apr–Jun 2026. Covered machine learning, NLP, and generative AI foundations. Grade O (Outstanding).
-- **Python Full Stack Developer Virtual Internship** · EduSkills / APSCHE · Jan–Mar 2026. Built applications using Python, Django, SQL, and web technologies. Grade O (Outstanding).
+- **AWS Generative AI Virtual Internship** · AICTE / EduSkills · Apr–Jun 2026. An eight-week remote program covering Amazon SageMaker, XGBoost, NLP, prompt engineering, and responsible AI. **Grade O (Outstanding).**
+- **Python Full Stack Developer Virtual Internship** · EduSkills / APSCHE · Jan–Mar 2026. A 10-week, 120-hour remote program covering Python, Django, SQL, HTML, CSS, JavaScript, jQuery, and Git. **Grade O (Outstanding).**
 - **B.Tech, Computer Science & Engineering** · Geethanjali Institute of Science and Technology · 2023–2027.
 
-### Selected credentials and highlights
+### Certifications
 
+- **Cloud:** [AWS Academy Machine Learning for NLP](https://www.credly.com/go/kCg7it0n) · AWS Cloud Computing (APSSDC) · Google Cloud Computing Foundations & Generative AI (GDSC, eight courses).
+- **Google Cloud / Coursera:** [Introduction to Generative AI](https://coursera.org/verify/Q2TKBQ0LW3WE) · [Introduction to Large Language Models](https://coursera.org/verify/QT5BESYQBKGF) · [Introduction to Responsible AI](https://coursera.org/verify/AS6TIAD3EVQN).
+- **Infosys Springboard:** Basics of Python · Explore Machine Learning using Python · Introduction to AI, Deep Learning, and NLP.
+- **IIT Bombay Spoken Tutorial:** Java (85%) · PostgreSQL (90%).
+- **NPTEL:** Natural Language Processing, Elite (IIT Kharagpur, 60%) · Quantum Computing: Algorithms & Qiskit (IIT Madras, 47%).
+- **Udemy:** [Conflict Resolution in Leadership & Talent Management](https://ude.my/UC-6611d901-33c5-4e6c-9184-2cabec503adf).
 
+### Achievements
 
-- [AWS Academy Graduate: Machine Learning for NLP](https://www.credly.com/go/kCg7it0n)
-- [Google Cloud: Introduction to Generative AI](https://coursera.org/verify/Q2TKBQ0LW3WE)
-- Java and PostgreSQL training · IIT Bombay Spoken Tutorial
-- 48-hour Vibrant national-level hackathon · Geethanjali Institute and Vaultsphere AI Technologies
+- **Grade O (Outstanding)** in both structured internships.
+- **48-hour Vibrant national-level hackathon** · Geethanjali Institute and Vaultsphere AI Technologies.
+- **100% score** in secondary education · Fathima Convent High School
+- **Cynosure 2k24** · Technical Quiz & Symposium, Sri Venkateswara University College of Engineering
+- **Industrial Visit Certificate** · BICS Global (2025)
+- **Outstanding Achievement Award** · AWS Student Builder Group, Geethanjali Institute
 
 ## GitHub activity
 
@@ -149,4 +162,6 @@ These totals exclude this profile README repository and all private repositories
 
 I'm open to **software engineering internships and entry-level roles**.
 
-[![Portfolio](./assets/dev-dashboard/button-portfolio.svg)](https://harsha10003-portfolio.vercel.app/) [![LinkedIn](./assets/dev-dashboard/button-linkedin.svg)](https://www.linkedin.com/in/harshavardhanreddy-280392298/) [![GitHub repositories](./assets/dev-dashboard/button-github.svg)](https://github.com/harsha895155?tab=repositories)
+[![Portfolio](./assets/dev-dashboard/button-portfolio.svg)](https://harsha10003-portfolio.vercel.app/) [![LinkedIn](./assets/dev-dashboard/button-linkedin.svg)](https://www.linkedin.com/in/harshavardhanreddy-280392298/) [![GitHub repositories](./assets/dev-dashboard/button-github.svg)](https://github.com/harsha895155?tab=repositories) [![Email](./assets/profile-buttons/email.svg)](mailto:harshavardhan10003@gmail.com)
+
+##
