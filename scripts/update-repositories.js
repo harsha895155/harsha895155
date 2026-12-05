@@ -170,6 +170,7 @@ async function main() {
     const marker = new RegExp('<!-- ' + key + ':START -->[\\s\\S]*?<!-- ' + key + ':END -->');
     if (marker.test(readme)) readme = readme.replace(marker, () => block);
   }
+  readme = await require('./update-coding-highlights').updateCodingHighlights(readme);
   fs.writeFileSync(README_PATH, readme, 'utf8');
   try {
     await require('./update-contributions').updateContributions(USERNAME);

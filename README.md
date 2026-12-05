@@ -112,11 +112,38 @@ All public project repositories, with the available demos, language, stars, fork
 
 ## Coding profiles
 
-| Platform | My profile |
-| :-- | :-- |
-| LeetCode | [harsha10003](https://leetcode.com/u/harsha10003/) |
-| Codeforces | Saved handle: `harsha895155`. Codeforces reports it was not found. |
-| HackerRank | [harsha936_](https://www.hackerrank.com/profile/harsha936_) |
+Highlights come directly from each platform. The daily refresh keeps the last verified figures if a source is temporarily unavailable.
+
+### LeetCode
+
+<!-- CODING-LEETCODE:START -->
+
+**48 problems solved** · 28 easy · 19 medium · 1 hard
+
+_Last verified: 2026-12-05 UTC · [LeetCode profile](https://leetcode.com/u/harsha10003/)._
+
+<!-- CODING-LEETCODE:END -->
+
+### HackerRank
+
+<!-- CODING-HACKERRANK:START -->
+
+- **Java: 2 stars** · 8 solved in this track
+- **Problem Solving: 1 star** · 11 solved in this track
+
+_Last verified: 2026-12-05 UTC · [HackerRank profile](https://www.hackerrank.com/profile/harsha936_)._
+
+<!-- CODING-HACKERRANK:END -->
+
+### Codeforces
+
+<!-- CODING-CODEFORCES:START -->
+
+Codeforces could not find the saved handle `harsha895155`. No rating or rank is shown.
+
+_Last verified: 2026-12-05 UTC · [Codeforces](https://codeforces.com/api/user.info?handles=harsha895155)._
+
+<!-- CODING-CODEFORCES:END -->
 
 **Badges:** [Credly](https://www.credly.com/users/harsha10003/badges/credly) · [Coding profiles on my portfolio](https://harsha10003-portfolio.vercel.app/#coding-profiles)
 
