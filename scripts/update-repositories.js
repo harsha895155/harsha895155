@@ -171,6 +171,11 @@ async function main() {
     if (marker.test(readme)) readme = readme.replace(marker, () => block);
   }
   fs.writeFileSync(README_PATH, readme, 'utf8');
+  try {
+    await require('./update-contributions').updateContributions(USERNAME);
+  } catch (error) {
+    console.warn('Contribution snapshot unchanged: ' + error.message);
+  }
   console.log('Successfully updated README.md with latest repository information!');
 }
 

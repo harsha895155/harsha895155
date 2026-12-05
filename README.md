@@ -1,17 +1,19 @@
-<p><picture><img src="./assets/build-log/intro-aligned.svg" alt="Harshavardhan Reddy, full-stack developer. Animated highlights: web apps, APIs, databases and IoT." width="100%"></picture></p>
+<p><picture><img src="./assets/dev-dashboard/hero.svg" alt="Harshavardhan Reddy: full-stack developer building web apps, APIs, and connected devices." width="100%"></picture></p>
 
-<p><picture><img src="./assets/profile-editorial/intro-no-fake-buttons.svg" alt="I build for the web. React interfaces, APIs and databases. Sometimes the data starts at a sensor." width="100%"></picture></p>
+[![Portfolio](./assets/dev-dashboard/button-portfolio.svg)](https://harsha10003-portfolio.vercel.app/) [![Selected projects](./assets/dev-dashboard/button-projects.svg)](#selected-projects) [![LinkedIn](./assets/dev-dashboard/button-linkedin.svg)](https://www.linkedin.com/in/harshavardhanreddy-280392298/) [![GitHub calendar](./assets/dev-dashboard/button-calendar.svg)](#github-activity)
 
-[![React projects](./assets/profile-buttons/skill-react.svg)](#react-examples) [![Node.js projects](./assets/profile-buttons/skill-node.svg)](#nodejs-examples) [![Python projects](./assets/profile-buttons/skill-python.svg)](#python-examples)
+## Quick intro
 
-> **Full-stack developer · B.Tech CSE ’27 · Nellore, India**  
-> I work on the whole path from interface to database and deployment.
+<p><picture><img src="./assets/dev-dashboard/chat.svg" alt="A chat-style introduction: full-stack apps and live dashboards, from interface to data." width="100%"></picture></p>
 
-[![Portfolio](./assets/profile-buttons/portfolio.svg)](https://harsha10003-portfolio.vercel.app/) [![Selected projects](./assets/profile-buttons/projects.svg)](#selected-projects) [![LinkedIn](./assets/profile-buttons/linkedin.svg)](https://www.linkedin.com/in/harshavardhanreddy-280392298/) [![Email](./assets/profile-buttons/email.svg)](mailto:harshavardhan10003@gmail.com)
+**Full-stack developer · B.Tech CSE ’27 · Nellore, India**
+I build React interfaces, APIs in Node.js and Python, and dashboards for data from connected devices.
 
 ## Technical toolkit
 
-<p><picture><img src="./assets/build-log/toolkit-aurora.svg" alt="Animated skills board: React, TypeScript, Tailwind CSS, Node.js, Express, Python, Django, MongoDB, PostgreSQL, SQL, Flutter, Capacitor and ESP32." width="100%"></picture></p>
+<p><picture><img src="./assets/dev-dashboard/stack.svg" alt="Technical stack: frontend, backend, databases, mobile, hardware, and delivery." width="100%"></picture></p>
+
+[![React projects](./assets/dev-dashboard/button-react.svg)](#react-examples) [![Node.js projects](./assets/dev-dashboard/button-node.svg)](#nodejs-examples) [![Python projects](./assets/dev-dashboard/button-python.svg)](#python-examples)
 
 - **Frontend:** React, TypeScript, JavaScript, Vite, Tailwind CSS
 - **Backend and data:** Node.js, Express, Python, Django, REST APIs, MongoDB, PostgreSQL, SQL
@@ -32,34 +34,42 @@
 
 ## Selected projects
 
-<p><picture><img src="./assets/build-log/work-aurora.svg" alt="Selected builds: sensors, storefronts, finance and productivity." width="100%"></picture></p>
+<p><picture><img src="./assets/dev-dashboard/work.svg" alt="Selected projects spanning IoT, storefronts, personal finance, and productivity." width="100%"></picture></p>
 
-### 01 · AirGuard
-
-<p><picture><img src="./assets/profile-editorial/airguard-aurora.svg" alt="AirGuard. From ESP32 sensor readings to a live air-quality dashboard." width="100%"></picture></p>
-
-**The build:** ESP32 nodes send readings to an Express API and MongoDB. A React dashboard visualizes trends and alerts, and a Flutter app uses the same API.
-
-`ESP32` `React` `Express` `MongoDB` `Flutter`  
-[![Live demo](./assets/profile-buttons/demo.svg)](https://airguard-hyperlocal.vercel.app/) [![Source code](./assets/profile-buttons/code.svg)](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System)
-
-### 02 · VideStore
-
-<p><picture><img src="./assets/profile-editorial/videstore-aurora.svg" alt="VideStore. A storefront on one side. Inventory and orders on the other." width="100%"></picture></p>
-
-**The build:** A filterable catalog, cart and order tracking for shoppers, plus an admin dashboard for inventory and orders. Cloudinary stores product images.
-
-`React` `Node.js` `Express` `MongoDB` `Cloudinary`  
-[![Live demo](./assets/profile-buttons/demo.svg)](https://videstore-ten.vercel.app/) [![Source code](./assets/profile-buttons/code.svg)](https://github.com/harsha895155/VIDESTORE)
-
-### 03 · Hollow
-
-<p><picture><img src="./assets/profile-editorial/hollow-aurora.svg" alt="Hollow. From receipts and transactions to budgets and spending charts." width="100%"></picture></p>
-
-**The build:** Income and expense tracking, category budgets, receipt attachments and report exports, with Recharts for spending trends and Capacitor for mobile.
-
-`React` `Express` `Recharts` `Capacitor`  
-[![Live demo](./assets/profile-buttons/demo.svg)](https://harsha895155.github.io/Hollow/) [![Source code](./assets/profile-buttons/code.svg)](https://github.com/harsha895155/Hollow)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a name="01--airguard"></a>01 · AirGuard</h3>
+<p><picture><img src="./assets/dev-dashboard/airguard.svg" alt="01 · AirGuard project artwork." width="100%"></picture></p>
+<p>Live air quality, charts, and alerts from ESP32 sensors.</p>
+<p><code>React · Express · MongoDB · Flutter</code></p>
+<p><a href="https://airguard-hyperlocal.vercel.app/"><img src="./assets/dev-dashboard/button-demo.svg" alt="Live demo: 01 · AirGuard"></a> <a href="https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System"><img src="./assets/dev-dashboard/button-code.svg" alt="Source code: 01 · AirGuard"></a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a name="02--videstore"></a>02 · VideStore</h3>
+<p><picture><img src="./assets/dev-dashboard/videstore.svg" alt="02 · VideStore project artwork." width="100%"></picture></p>
+<p>A filterable storefront and an admin dashboard for inventory and orders.</p>
+<p><code>React · Node.js · Cloudinary</code></p>
+<p><a href="https://videstore-ten.vercel.app/"><img src="./assets/dev-dashboard/button-demo.svg" alt="Live demo: 02 · VideStore"></a> <a href="https://github.com/harsha895155/VIDESTORE"><img src="./assets/dev-dashboard/button-code.svg" alt="Source code: 02 · VideStore"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a name="03--hollow"></a>03 · Hollow</h3>
+<p><picture><img src="./assets/dev-dashboard/hollow.svg" alt="03 · Hollow project artwork." width="100%"></picture></p>
+<p>Budgeting, receipt attachments, spending charts, and reports.</p>
+<p><code>React · Express · Recharts · Capacitor</code></p>
+<p><a href="https://harsha895155.github.io/Hollow/"><img src="./assets/dev-dashboard/button-demo.svg" alt="Live demo: 03 · Hollow"></a> <a href="https://github.com/harsha895155/Hollow"><img src="./assets/dev-dashboard/button-code.svg" alt="Source code: 03 · Hollow"></a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a name="04--minddesk"></a>04 · MindDesk</h3>
+<p><picture><img src="./assets/dev-dashboard/minddesk.svg" alt="04 · MindDesk project artwork." width="100%"></picture></p>
+<p>A focused workspace for creating and organizing notes.</p>
+<p><code>JavaScript · Web app</code></p>
+<p><a href="https://mind-desk-system.vercel.app/"><img src="./assets/dev-dashboard/button-demo.svg" alt="Live demo: 04 · MindDesk"></a> <a href="https://github.com/harsha895155/Digital-Notes-Management-System"><img src="./assets/dev-dashboard/button-code.svg" alt="Source code: 04 · MindDesk"></a></p>
+</td>
+</tr>
+</table>
 
 <!-- HOLLOW-STATS:START -->
 
@@ -67,19 +77,11 @@
 
 <!-- HOLLOW-STATS:END -->
 
-### 04 · MindDesk
-
-<p><picture><img src="./assets/profile-editorial/minddesk-aurora.svg" alt="MindDesk. A focused workspace to create and organize notes." width="100%"></picture></p>
-
-**The build:** A web app for creating and organizing notes.
-
-[![Live demo](./assets/profile-buttons/demo.svg)](https://mind-desk-system.vercel.app/) [![Source code](./assets/profile-buttons/code.svg)](https://github.com/harsha895155/Digital-Notes-Management-System)
-
 **Also on GitHub:** [FineTech / GRAMMPAY](https://github.com/harsha895155/FineTech), a banking demo with JWT-protected routes and bcrypt credential hashing · [Django blog](https://github.com/harsha895155/blog_folut-main), with publishing, comments, and tagging.
 
 ## Experience and education
 
-<p><picture><img src="./assets/profile-editorial/experience-aurora.svg" alt="Learning by building. Python and Django full-stack work. AWS training in ML, NLP and GenAI." width="100%"></picture></p>
+<p><picture><img src="./assets/dev-dashboard/experience.svg" alt="Experience, education, and professional credentials." width="100%"></picture></p>
 
 - **AWS Generative AI Virtual Internship** · AICTE / EduSkills · Apr–Jun 2026. Covered machine learning, NLP, and generative AI foundations. Grade O (Outstanding).
 - **Python Full Stack Developer Virtual Internship** · EduSkills / APSCHE · Jan–Mar 2026. Built applications using Python, Django, SQL, and web technologies. Grade O (Outstanding).
@@ -87,7 +89,7 @@
 
 ### Selected credentials and highlights
 
-<p><picture><img src="./assets/profile-editorial/credentials-aurora.svg" alt="Beyond the coursework. Cloud and NLP credentials, Java and SQL training, and a hackathon." width="100%"></picture></p>
+
 
 - [AWS Academy Graduate: Machine Learning for NLP](https://www.credly.com/go/kCg7it0n)
 - [Google Cloud: Introduction to Generative AI](https://coursera.org/verify/Q2TKBQ0LW3WE)
@@ -96,7 +98,7 @@
 
 ## GitHub activity
 
-<p><picture><img src="./assets/profile-editorial/activity-aurora.svg" alt="Follow the work. Repository data from GitHub’s API. Push dates are shown in UTC." width="100%"></picture></p>
+<p><picture><img src="./assets/dev-dashboard/contributions.svg" alt="A daily snapshot of the public GitHub contribution calendar, including current and longest streaks in the displayed year." width="100%"></picture></p>
 
 <!-- PROFILE-STATS:START -->
 
@@ -143,8 +145,8 @@ These totals exclude this profile README repository and all private repositories
 
 ## Contact
 
-<p><picture><img src="./assets/profile-editorial/contact-aurora.svg" alt="Let’s build something. Open to software engineering internships and entry-level roles." width="100%"></picture></p>
+<p><picture><img src="./assets/dev-dashboard/contact.svg" alt="Open to software engineering internships and entry-level roles." width="100%"></picture></p>
 
 I'm open to **software engineering internships and entry-level roles**.
 
-[![Portfolio](./assets/profile-buttons/portfolio.svg)](https://harsha10003-portfolio.vercel.app/) [![LinkedIn](./assets/profile-buttons/linkedin.svg)](https://www.linkedin.com/in/harshavardhanreddy-280392298/) [![Email](./assets/profile-buttons/email.svg)](mailto:harshavardhan10003@gmail.com)
+[![Portfolio](./assets/dev-dashboard/button-portfolio.svg)](https://harsha10003-portfolio.vercel.app/) [![LinkedIn](./assets/dev-dashboard/button-linkedin.svg)](https://www.linkedin.com/in/harshavardhanreddy-280392298/) [![GitHub repositories](./assets/dev-dashboard/button-github.svg)](https://github.com/harsha895155?tab=repositories)
