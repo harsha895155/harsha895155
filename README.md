@@ -115,7 +115,7 @@ All public project repositories, with the available demos, language, stars, fork
 | Platform | My profile |
 | :-- | :-- |
 | LeetCode | [harsha10003](https://leetcode.com/u/harsha10003/) |
-| Codeforces | [harsha895155](https://codeforces.com/profile/harsha895155) |
+| Codeforces | Saved handle: `harsha895155`. Codeforces reports it was not found. |
 | HackerRank | [harsha936_](https://www.hackerrank.com/profile/harsha936_) |
 
 **Badges:** [Credly](https://www.credly.com/users/harsha10003/badges/credly) · [Coding profiles on my portfolio](https://harsha10003-portfolio.vercel.app/#coding-profiles)
