@@ -96,11 +96,11 @@ All public project repositories, with the available demos, language, stars, fork
 
 <!-- REPOSITORIES:START -->
 
-> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-06 05:28 UTC***
+> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-07 05:50 UTC***
 
 | Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |
 |:---|:---|:---:|:---:|:---:|:---:|
-| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-12-04` |
+| [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-12-06` |
 | [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
 | [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://airguard-hyperlocal.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
 | [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
@@ -124,7 +124,7 @@ All public project repositories, with the available demos, language, stars, fork
 
 **50 problems solved** · 29 easy · 20 medium · 1 hard
 
-_Last verified: 2026-12-06 UTC · [LeetCode profile](https://leetcode.com/u/harsha10003/)._
+_Last verified: 2026-12-07 UTC · [LeetCode profile](https://leetcode.com/u/harsha10003/)._
 
 <!-- CODING-LEETCODE:END -->
 
@@ -139,7 +139,7 @@ _Last verified: 2026-12-06 UTC · [LeetCode profile](https://leetcode.com/u/hars
 - **Java: 2 stars** · 8 solved in this track
 - **Problem Solving: 1 star** · 11 solved in this track
 
-_Last verified: 2026-12-06 UTC · [HackerRank profile](https://www.hackerrank.com/profile/harsha936_)._
+_Last verified: 2026-12-07 UTC · [HackerRank profile](https://www.hackerrank.com/profile/harsha936_)._
 
 <!-- CODING-HACKERRANK:END -->
 
@@ -155,7 +155,7 @@ _Last verified: 2026-12-06 UTC · [HackerRank profile](https://www.hackerrank.co
 
 Codeforces could not find the saved handle `harsha895155`. No rating or rank is shown.
 
-_Last verified: 2026-12-06 UTC · [Codeforces](https://codeforces.com/api/user.info?handles=harsha895155)._
+_Last verified: 2026-12-07 UTC · [Codeforces](https://codeforces.com/api/user.info?handles=harsha895155)._
 
 <!-- CODING-CODEFORCES:END -->
 
@@ -345,7 +345,7 @@ These totals exclude this profile README repository and all private repositories
 <h3>Recent repository pushes (UTC)</h3>
 <p><picture><img src="./assets/dev-dashboard/section-stats-pushes.svg" alt="" width="100%"></picture></p>
 
-- [portfolio](https://github.com/harsha895155/portfolio): 2026-12-04
+- [portfolio](https://github.com/harsha895155/portfolio): 2026-12-06
 - [Digital-Notes-Management-System](https://github.com/harsha895155/Digital-Notes-Management-System): 2026-12-02
 - [IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System): 2026-12-02
 
