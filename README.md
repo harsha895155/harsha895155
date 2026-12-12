@@ -96,13 +96,12 @@ All public project repositories, with the available demos, language, stars, fork
 
 <!-- REPOSITORIES:START -->
 
-> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-11 13:19 UTC***
+> 🤖 *GitHub API snapshot · Refreshed daily · Last checked: **2026-12-12 13:25 UTC***
 
 | Repository | Description | Language | Live Demo | Stars / Forks | Last push (UTC) |
 |:---|:---|:---:|:---:|:---:|:---:|
 | [**portfolio**](https://github.com/harsha895155/portfolio) | Personal developer portfolio website showcasing projects and certifications | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha10003-portfolio.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-12-06` |
 | [**Digital-Notes-Management-System**](https://github.com/harsha895155/Digital-Notes-Management-System) | Digital Notes Management System web application | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://mind-desk-system.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
-| [**IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System**](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System) | AirGuard is an IoT-based hyperlocal air quality monitoring and alert system that integrates ESP32 sensors, real-time environmental data, cloud storage, and an interactive dashboard to visualize air quality, track historical trends, and support timely alerts. | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://airguard-hyperlocal.vercel.app/) | ⭐ 0 · 🍴 0 | `2026-12-02` |
 | [**Hollow**](https://github.com/harsha895155/Hollow) | Production-Grade Financial Intelligence, Expense Tracker & PWA Mobile App | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://harsha895155.github.io/Hollow/) | ⭐ 1 · 🍴 0 | `2026-10-04` |
 | [**blog_folut-main**](https://github.com/harsha895155/blog_folut-main) | A full-featured blogging platform built with Django 4.2 and Bootstrap 4. Supports complete CRUD for posts, commenting, like/dislike reactions via AJAX, tagging (django-taggit), draft/publish workflow, category filtering, user profiles with photo uploads, and AWS S3 media storage. Uses a clean service-layer architecture with class-based views. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | — | ⭐ 0 · 🍴 0 | `2026-07-06` |
 | [**VIDESTORE**](https://github.com/harsha895155/VIDESTORE) | Full-Stack Fashion E-Commerce Platform inspired by Zara/Nike with Razorpay & Cloudinary | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [Live demo](https://videstore-ten.vercel.app/) | ⭐ 1 · 🍴 0 | `2026-05-13` |
@@ -124,7 +123,7 @@ All public project repositories, with the available demos, language, stars, fork
 
 **50 problems solved** · 29 easy · 20 medium · 1 hard
 
-_Last verified: 2026-12-11 UTC · [LeetCode profile](https://leetcode.com/u/harsha10003/)._
+_Last verified: 2026-12-12 UTC · [LeetCode profile](https://leetcode.com/u/harsha10003/)._
 
 <!-- CODING-LEETCODE:END -->
 
@@ -139,7 +138,7 @@ _Last verified: 2026-12-11 UTC · [LeetCode profile](https://leetcode.com/u/hars
 - **Java: 2 stars** · 8 solved in this track
 - **Problem Solving: 1 star** · 11 solved in this track
 
-_Last verified: 2026-12-11 UTC · [HackerRank profile](https://www.hackerrank.com/profile/harsha936_)._
+_Last verified: 2026-12-12 UTC · [HackerRank profile](https://www.hackerrank.com/profile/harsha936_)._
 
 <!-- CODING-HACKERRANK:END -->
 
@@ -155,7 +154,7 @@ _Last verified: 2026-12-11 UTC · [HackerRank profile](https://www.hackerrank.co
 
 Codeforces could not find the saved handle `harsha895155`. No rating or rank is shown.
 
-_Last verified: 2026-12-11 UTC · [Codeforces](https://codeforces.com/api/user.info?handles=harsha895155)._
+_Last verified: 2026-12-12 UTC · [Codeforces](https://codeforces.com/api/user.info?handles=harsha895155)._
 
 <!-- CODING-CODEFORCES:END -->
 
@@ -327,7 +326,7 @@ Figures come directly from each coding platform and are refreshed daily. [See co
 <h3>Public project milestones</h3>
 <p><picture><img src="./assets/dev-dashboard/section-stats-milestones.svg" alt="" width="100%"></picture></p>
 
-![Public projects: 7](https://img.shields.io/badge/Public%20projects-7-164A43?style=flat-square) ![Stars received: 4](https://img.shields.io/badge/Stars%20received-4-164A43?style=flat-square) ![Forks: 0](https://img.shields.io/badge/Forks-0-164A43?style=flat-square)
+![Public projects: 6](https://img.shields.io/badge/Public%20projects-6-164A43?style=flat-square) ![Stars received: 4](https://img.shields.io/badge/Stars%20received-4-164A43?style=flat-square) ![Forks: 0](https://img.shields.io/badge/Forks-0-164A43?style=flat-square)
 
 These totals exclude this profile README repository and all private repositories.
 
@@ -336,7 +335,7 @@ These totals exclude this profile README repository and all private repositories
 <h3>Primary languages by repository</h3>
 <p><picture><img src="./assets/dev-dashboard/section-stats-languages.svg" alt="" width="100%"></picture></p>
 
-**JavaScript** 5 · **HTML** 1 · **Python** 1
+**JavaScript** 4 · **HTML** 1 · **Python** 1
 
 </td>
 </tr>
@@ -347,7 +346,7 @@ These totals exclude this profile README repository and all private repositories
 
 - [portfolio](https://github.com/harsha895155/portfolio): 2026-12-06
 - [Digital-Notes-Management-System](https://github.com/harsha895155/Digital-Notes-Management-System): 2026-12-02
-- [IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System](https://github.com/harsha895155/IOT-Based-Hyperlocal-Air-Quality-Monitoring-and-alert-System): 2026-12-02
+- [Hollow](https://github.com/harsha895155/Hollow): 2026-10-04
 
 [View the live contribution calendar on GitHub](https://github.com/harsha895155#js-contribution-activity)
 
